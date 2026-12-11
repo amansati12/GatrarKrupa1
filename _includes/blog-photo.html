@@ -1,0 +1,4 @@
+<img class="blog-photo{% unless include.photo.hasBlueFrame %} blog-photo-border{% endunless %}"
+     src="{{ include.photo.src | relative_url }}" alt="{{ include.photo.alt | escape }}"
+     width="{{ include.photo.width }}" height="{{ include.photo.height }}"
+     loading="{{ include.loading | default: 'lazy' }}" decoding="async">

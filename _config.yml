@@ -1,0 +1,31 @@
+title: Gatrar Krupa Taxi Service
+url: https://gatrarkrupa.com
+lang: en-IN
+indexable: false
+google_site_verification: ""
+google_review_url: ""
+analytics_id: ""
+live_google_reviews: true
+baseurl: ""
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+include:
+  - _headers
+  - _redirects
+  - _routes.json
+
+exclude:
+  - ASSET_SOURCES.md
+  - DEPLOYMENT.md
+  - README.md
+  - functions
+  - node_modules
+  - package.json
+  - package-lock.json
+  - server
+  - wrangler.jsonc

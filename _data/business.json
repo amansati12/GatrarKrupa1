@@ -1,0 +1,40 @@
+{
+  "name": "Gatrar Krupa Taxi Service",
+  "domain": "https://gatrarkrupa.com",
+  "city": "Porbandar",
+  "address": "Sudama Chowk, Porbandar, Gujarat 360575, India",
+  "phone": {
+    "display": "+91 98794 50813",
+    "href": "tel:+919879450813"
+  },
+  "secondaryPhone": {
+    "display": "+91 96647 06577",
+    "href": "tel:+919664706577"
+  },
+  "whatsapp": "919879450813",
+  "email": {
+    "value": "GatrarKrupa@gmail.com",
+    "verified": false
+  },
+  "hours": {
+    "text": "24/7 booking assistance",
+    "verified": false
+  },
+  "statistics": {
+    "experienceYears": 11,
+    "vehicles": 5,
+    "kilometres": 500000,
+    "customers": 100,
+    "verified": false
+  },
+  "logo": {
+    "src": "/images/logo/gatrar-krupa-taxi-service.webp",
+    "width": 640,
+    "height": 320
+  },
+  "googleProfile": "https://share.google/mNFEZVPr7CguE0dnw",
+  "googleMapsUrl": "https://maps.app.goo.gl/o7SpXdmoCmBMqrtq6",
+  "googleMapsEmbed": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s1407884779929768273",
+  "whatsappVerified": false,
+  "socialLinks": []
+}

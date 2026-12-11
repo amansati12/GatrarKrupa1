@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+  {% if page.noindex or site.indexable != true %}<meta name="robots" content="noindex, follow">{% endif %}
+  {% if site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">{% endif %}
+  {% unless page.path_name == "/404" %}
+  {% assign canonical_path = page.path_name %}
+  {% if canonical_path == "/" %}{% assign canonical_path = "" %}{% endif %}
+  {% assign canonical = site.url | append: site.baseurl | append: canonical_path %}
+  <link rel="canonical" href="{{ canonical | escape }}">
+  {% if page.social_title %}
+  <meta property="og:title" content="{{ page.social_title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ canonical | escape }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:type" content="{{ page.social_type | default: 'website' }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.social_title | escape }}">
+  <meta name="twitter:description" content="{{ page.description | escape }}">
+  {% if page.social_image %}
+  {% assign social_image = page.social_image | absolute_url %}
+  <meta property="og:image" content="{{ social_image | escape }}">
+  <meta property="og:image:alt" content="{{ page.social_alt | escape }}">
+  <meta name="twitter:image" content="{{ social_image | escape }}">
+  <meta name="twitter:image:alt" content="{{ page.social_alt | escape }}">
+  {% endif %}
+  {% endif %}
+  {% endunless %}
+  <link rel="icon" href="{{ '/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/reset.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/motion.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/jekyll.css' | relative_url }}">
+  {% if page.section == 'about-us' %}<link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url }}">{% endif %}
+  {% if page.section == 'drivers' %}<link rel="stylesheet" href="{{ '/assets/css/drivers.css' | relative_url }}">{% endif %}
+  {% if page.section == 'home' or page.section == 'testimonials' or page.section == 'google-reviews' %}<link rel="stylesheet" href="{{ '/assets/css/reviews.css' | relative_url }}">{% endif %}
+  {% if page.hero_poster %}
+  <link rel="preload" as="image" href="{{ page.mobile_poster | relative_url }}" media="(max-width: 760px)">
+  <link rel="preload" as="image" href="{{ page.hero_poster | relative_url }}" media="(min-width: 761px)">
+  {% endif %}
+  <script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</head>
+<body id="site-top"
+      data-base-url="{{ site.baseurl }}"
+      data-business-name="{{ site.data.business.name | escape }}"
+      data-whatsapp="{{ site.data.business.whatsapp }}"
+      data-map-embed="{{ site.data.business.googleMapsEmbed | escape }}"
+      data-analytics-id="{{ site.analytics_id | escape }}">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  {% include business-schema.html %}
+  {% include header.html %}
+  {% if page.section != 'home' %}
+    {% assign backgrounds = site.data.title_backgrounds %}
+    {% assign banner_key = backgrounds.pages[page.path_name] | default: backgrounds.sections[page.section] | default: 'coast' %}
+    {% assign banner = backgrounds.assets[banner_key] %}
+    {% assign mobile_banner = banner.mobile | default: banner.desktop %}
+  {% endif %}
+  <main id="main-content" tabindex="-1"{% if banner %} style="--title-image: url('{{ banner.desktop | relative_url }}'); --title-image-mobile: url('{{ mobile_banner | relative_url }}');"{% endif %}>
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  {% include floating-actions.html %}
+</body>
+</html>

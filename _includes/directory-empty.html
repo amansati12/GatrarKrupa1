@@ -1,0 +1,11 @@
+<div class="panel empty-state" data-directory-empty hidden>
+  {% case include.kind %}
+    {% when 'route' %}
+      <h3>No matching routes</h3><p>Try another destination or contact us to discuss a custom journey.</p>
+      <a href="{{ '/book-now' | relative_url }}" class="btn outline">Request a quote {% include arrow-up-right.html %}</a>
+    {% when 'vehicle' %}
+      <h3>No matching vehicles</h3><p>Clear the filters or ask the team to confirm the best option for your group.</p>
+    {% when 'article' %}
+      <h3>No matching articles</h3><p>Try a different keyword or category.</p>
+  {% endcase %}
+</div>

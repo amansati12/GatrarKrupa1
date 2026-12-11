@@ -1,0 +1,16 @@
+{% assign article = include.article %}
+{% assign url = '/blog/' | append: article.slug | relative_url %}
+<article class="card" data-depth="card" data-stagger data-query="{{ article.title | append: ' ' | append: article.description | escape }}" data-categories="{{ article.category | escape }}">
+  {% if article.image %}
+  <div class="card-media full-photo blog-card-media">
+    {% include blog-photo.html photo=article.image %}
+  </div>
+  {% endif %}
+  <div class="card-body">
+    <p class="mini-label">{{ article.category | escape }} · {{ article.readingTime }} min read</p>
+    <h3><a href="{{ url }}">{{ article.title | escape }}</a></h3>
+    <p>{{ article.description | escape }}</p>
+    <a class="text-link" href="{{ url }}">Read More {% include arrow-up-right.html %}</a>
+    {% include media-credit.html media=article.image %}
+  </div>
+</article>

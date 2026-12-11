@@ -1,0 +1,22 @@
+{% for item in site.data.navigation %}
+  {% assign active = false %}
+  {% assign item_section = item.href | remove_first: '/' %}
+  {% if item_section == "" %}{% assign item_section = "home" %}{% endif %}
+  {% if page.section == item_section %}{% assign active = true %}{% endif %}
+  {% for child in item.children %}
+    {% assign child_section = child.href | remove_first: '/' %}
+    {% if page.section == child_section %}{% assign active = true %}{% endif %}
+  {% endfor %}
+  <li{% if active %} class="active"{% endif %}>
+    {% if item.children %}
+    <button aria-controls="nav-{{ item_section }}-links" aria-expanded="false" class="nav-trigger" id="nav-{{ item_section }}" type="button" disabled>{{ item.label | escape }}{% include chevron.html direction="down" size=13 %}</button>
+    <ul class="submenu" hidden id="nav-{{ item_section }}-links">
+      {% for child in item.children %}
+      <li><a href="{{ child.href | relative_url }}" {% if page.path_name == child.href %}aria-current="page"{% endif %}>{{ child.label | escape }}</a></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <a href="{{ item.href | relative_url }}" {% if page.path_name == item.href %}aria-current="page"{% endif %}>{{ item.label | escape }}</a>
+    {% endif %}
+  </li>
+{% endfor %}

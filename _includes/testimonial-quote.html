@@ -1,0 +1,4 @@
+<div data-testimonial {% unless forloop.first %}hidden{% endunless %}>
+  <p>{{ include.review.quote | escape }}</p>
+  <footer>{{ include.review.author | escape }} · <a class="text-link" href="{{ include.review.source | escape }}">{{ include.review.sourceLabel | escape }}</a></footer>
+</div>

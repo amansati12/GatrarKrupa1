@@ -1,0 +1,795 @@
+[
+  {
+    "slug": "book-taxi-porbandar",
+    "title": "How to Book a Reliable Taxi in Porbandar",
+    "category": "Booking Guides",
+    "description": "What to put in your first message, how to compare a taxi quote and which pickup details to confirm.",
+    "image": {
+      "src": "/images/1920x1080/hero/porbandar-taxi-poster.webp",
+      "alt": "Illustrative image of a white sedan on a coastal road",
+      "width": 1920,
+      "height": 1080
+    },
+    "sections": [
+      {
+        "heading": "Start with where you need to be",
+        "paragraphs": [
+          "Give the taxi operator a pickup landmark or share a map pin and name the gate, entrance or road where you can meet. An address in the market area may have a practical pickup point a short walk away. If you are going to the airport or station, give your departure time first so the driver can discuss a sensible pickup window."
+        ],
+        "photo": {
+          "src": "/images/routes/02-kirti-mandir.webp",
+          "alt": "Red and white façade of Kirti Mandir",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Kirti Mandir, Porbandar",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Ask for a quote you can compare",
+        "paragraphs": [
+          "Share the passenger count, bags, stops and whether you need the vehicle to return with you. Ask what the quote covers, including any kilometre minimum, driver charges, tolls and waiting. A kilometre rate alone leaves you guessing about the final bill. Compare quotations for the same route and included services."
+        ]
+      },
+      {
+        "heading": "Confirm the meeting details before departure",
+        "paragraphs": [
+          "Once availability is agreed, keep the quote and pickup details in one message thread. Ask when and how the driver will make contact and whom to call if the plan changes. If you have a tight connection, it is worth agreeing the departure time the day before."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare taxis and pricing",
+        "href": "/taxis"
+      },
+      {
+        "label": "Local taxi service in Porbandar",
+        "href": "/services/local-taxi"
+      }
+    ],
+    "sources": [],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "porbandar-to-dwarka-travel-guide",
+    "title": "Complete Porbandar to Dwarka Travel Guide",
+    "category": "Destination Guides",
+    "description": "Plan a direct ride or a darshan day, with time at Dwarkadhish Temple and the Gomti waterfront.",
+    "image": {
+      "src": "/images/routes/04-dwarkadhish-temple.webp",
+      "name": "Dwarkadhish Temple",
+      "alt": "Carved stone towers and flag at Dwarkadhish Temple",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080,
+      "hasBlueFrame": true
+    },
+    "sections": [
+      {
+        "heading": "Choose a schedule around your first visit",
+        "paragraphs": [
+          "Dwarkadhish Temple, also known as Jagat Mandir, is the main stop for many visitors. Check the current darshan schedule before picking a departure time. Plan a little time between arrival and darshan to accommodate walking from the vehicle drop point and any queues."
+        ]
+      },
+      {
+        "heading": "Pick one extra stop",
+        "paragraphs": [
+          "Gomti Ghat gives you a chance to spend time near the waterfront. Rukmini Devi Temple can be a separate stop if your group wants to see more of Dwarka. Agree which locations should be included in the quote and give your driver a clear time and meeting point after each visit."
+        ]
+      },
+      {
+        "heading": "Decide how you will travel back",
+        "paragraphs": [
+          "For a hotel stay, ask for a direct drop and share the hotel entrance. For a same-day visit, agree the return time and how the driver will handle waiting. If a member of your group has difficulty walking, discuss parking and the distances between sites before fixing the itinerary."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/services/hotel-transfers.webp",
+          "alt": "Illustration of travellers with luggage beside a car at a hotel entrance",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Illustrative hotel transfer",
+          "hasBlueFrame": true
+        }
+      }
+    ],
+    "links": [
+      {
+        "label": "Porbandar to Dwarka taxi",
+        "href": "/routes/porbandar-to-dwarka"
+      },
+      {
+        "label": "Plan a custom tour",
+        "href": "/tour-packages"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gujarat Tourism · Dwarkadhish Temple",
+        "href": "https://gujarattourism.com/tripplanner/details/305"
+      }
+    ],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "porbandar-to-somnath-road-trip",
+    "title": "Porbandar to Somnath Road Trip Guide",
+    "category": "Destination Guides",
+    "description": "Build a Somnath day trip around darshan and choose whether to include another stop on the coast.",
+    "image": {
+      "src": "/images/routes/03-somnath-temple.webp",
+      "name": "Somnath Temple",
+      "alt": "Front view of Somnath Temple beside the sea",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080,
+      "hasBlueFrame": true
+    },
+    "sections": [
+      {
+        "heading": "Anchor your day around the temple",
+        "paragraphs": [
+          "Consult the Shree Somnath Trust for current darshan, aarti and visitor information. Build flexibility around the visit, particularly on religious holidays. Agree where you will meet your driver after leaving the temple area and keep that information handy in case your mobile connection is weak."
+        ]
+      },
+      {
+        "heading": "Make a choice about additional stops",
+        "paragraphs": [
+          "Bhalka Tirth and Triveni Sangam appear in the trust’s visitor guidance and can be considered separately. If you want a coastal stop on the road from Porbandar, discuss Madhavpur before booking. Trying to fit every stop into a short outing can mean leaving before your group has seen the main places it came for."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/hero/gujarat-tour-poster.webp",
+          "alt": "Illustration of a car travelling on a highway through farmland",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Illustrative highway scene in Gujarat"
+        }
+      },
+      {
+        "heading": "Choose a finish time before setting off",
+        "paragraphs": [
+          "For a same-day return, work backward from when your group wants to be back in Porbandar. Ask about the quotation if you stay longer than planned. If staying overnight, make sure the drop location on your quote is your accommodation, especially if you will travel onward the following morning."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Porbandar to Somnath taxi",
+        "href": "/routes/porbandar-to-somnath"
+      },
+      {
+        "label": "Plan a custom tour",
+        "href": "/tour-packages"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shree Somnath Trust · Visitor information",
+        "href": "https://somnath.org/faq/"
+      },
+      {
+        "label": "Incredible India · Madhavpur",
+        "href": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/porbandar/madhavpur.html"
+      }
+    ],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "places-to-visit-porbandar",
+    "title": "Best Places to Visit in Porbandar",
+    "category": "Destination Guides",
+    "description": "Pair a morning at Kirti Mandir and Sudama Temple with a visit to the Porbandar waterfront.",
+    "image": {
+      "src": "/images/routes/01-porbandar-chopati-beach.webp",
+      "name": "Porbandar Chopati Beach",
+      "alt": "Aerial view of the promenade and sea at Porbandar Chopati Beach",
+      "category": "Tourist Destinations",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080,
+      "hasBlueFrame": true
+    },
+    "sections": [
+      {
+        "heading": "Begin in the older part of town",
+        "paragraphs": [
+          "Kirti Mandir is associated with Mahatma Gandhi’s birthplace. Sudama Temple makes a natural additional stop for a visit centred on the city’s history and devotional sites. Check visiting hours before leaving and ask where a taxi can reasonably drop you for the walk between sights."
+        ],
+        "photo": {
+          "src": "/images/routes/02-kirti-mandir.webp",
+          "alt": "Red and white façade of Kirti Mandir",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Kirti Mandir, Porbandar",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Give the waterfront its own time",
+        "paragraphs": [
+          "Leave a break between visits for a meal, then head to Porbandar Beach if the weather is suitable. Consider Shree Hari Temple on a longer outing. When planning for children or grandparents, pick two priorities and keep an optional stop in reserve if everyone is still comfortable."
+        ]
+      },
+      {
+        "heading": "Plan pickups around where you will actually finish",
+        "paragraphs": [
+          "A market visit or a long stroll can take you away from where the car dropped you. Agree an obvious meeting landmark and send a message when you are ready to leave. For a short first visit, a custom itinerary with a few agreed stops is easier to price than a list of places you may never reach."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "City sightseeing taxi",
+        "href": "/services/city-sightseeing"
+      },
+      {
+        "label": "Plan a custom tour",
+        "href": "/tour-packages"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incredible India · Porbandar",
+        "href": "https://www.incredibleindia.gov.in/en/gujarat/porbandar"
+      }
+    ],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "dwarka-somnath-religious-tour",
+    "title": "Planning a Dwarka and Somnath Religious Tour",
+    "category": "Trip Planning",
+    "description": "Choose the order of your temple visits, plan for waiting and keep the itinerary manageable for the whole group.",
+    "image": {
+      "src": "/images/routes/04-dwarkadhish-temple.webp",
+      "name": "Dwarkadhish Temple",
+      "alt": "Carved stone towers and flag at Dwarkadhish Temple",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080,
+      "hasBlueFrame": true
+    },
+    "sections": [
+      {
+        "heading": "Choose the places with fixed priorities",
+        "paragraphs": [
+          "Write down the temple visit or aarti time that matters most to you in each destination, then arrange transport around it. Check Dwarkadhish Temple and Somnath schedules separately. Especially for a family trip, make sure the schedule leaves time for meals and travel between the hotel and temple."
+        ]
+      },
+      {
+        "heading": "Leave room between Dwarka and Somnath",
+        "paragraphs": [
+          "A two-stop pilgrimage can be more comfortable when the main visits fall on different days. Consider an overnight stay and choose an order that suits your final destination. Keep optional attractions flexible and check whether the hotel can receive you if your temple visit finishes late."
+        ],
+        "photo": {
+          "src": "/images/routes/03-somnath-temple.webp",
+          "alt": "View of Somnath Temple and its seafront grounds",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Somnath Temple",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Ask for one clear quotation",
+        "paragraphs": [
+          "Share the full itinerary, especially whether Porbandar is both the pickup and final drop point. Ask how overnight driver allowance, daily minimum distance, tolls and waiting will be handled. If plans change on the trip, confirm new stops and costs in the same conversation."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Porbandar to Dwarka taxi",
+        "href": "/routes/porbandar-to-dwarka"
+      },
+      {
+        "label": "Porbandar to Somnath taxi",
+        "href": "/routes/porbandar-to-somnath"
+      },
+      {
+        "label": "Plan a custom tour",
+        "href": "/tour-packages"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gujarat Tourism · Dwarkadhish Temple",
+        "href": "https://gujarattourism.com/tripplanner/details/305"
+      },
+      {
+        "label": "Shree Somnath Trust · Visitor information",
+        "href": "https://somnath.org/faq/"
+      },
+      {
+        "label": "Incredible India · Gujarat itinerary",
+        "href": "https://www.incredibleindia.gov.in/en/trips/trip-listing/gujarat-sojourn-temples-beaches-dessert-retail-therapy-and-history-in-seven-days"
+      }
+    ],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "choose-family-taxi",
+    "title": "How to Choose the Right Taxi for a Family Trip",
+    "category": "Trip Planning",
+    "description": "Check seating, boot space and pickup needs before choosing the car for your next family outing.",
+    "image": {
+      "src": "/images/1920x1080/hero/gujarat-tour-poster.webp",
+      "alt": "Illustrative image of an MPV on a Gujarat highway",
+      "width": 1920,
+      "height": 1080
+    },
+    "sections": [
+      {
+        "heading": "Count the group and the bags together",
+        "paragraphs": [
+          "Write down how many people need seats and include children. Add large bags, strollers and mobility aids to the same list. A vehicle that fits your passengers with all rows in use may have less luggage space than you expect. Ask about the actual vehicle and tell the team if the bags are rigid or unusually large."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/taxis/fleet/maruti-ertiga-wide.webp",
+          "alt": "White Maruti Suzuki Ertiga parked under trees",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Maruti Suzuki Ertiga, an MPV option for family trips",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Consider the youngest and oldest travellers",
+        "paragraphs": [
+          "Discuss child-seat requirements in advance and confirm who will supply the seat and whether it can be fitted. If someone has trouble getting in and out of cars, ask about the entry height and which seats are easiest to reach. A pickup where the car can stop close by may matter as much as the choice of model."
+        ]
+      },
+      {
+        "heading": "Build breaks into the itinerary",
+        "paragraphs": [
+          "Plan places to stop that suit the people travelling, particularly if several generations are sharing a car. Share the proposed stops with the operator to check whether they change the price or timing. A relaxed timetable gives the group more flexibility on the day."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare taxis and pricing",
+        "href": "/taxis"
+      },
+      {
+        "label": "Plan a custom tour",
+        "href": "/tour-packages"
+      }
+    ],
+    "sources": [],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "one-way-vs-round-trip-taxi",
+    "title": "One-Way vs Round-Trip Taxi Booking",
+    "category": "Booking Guides",
+    "description": "Compare one-way, same-day return and multi-day taxi quotes using the details that affect the final fare.",
+    "image": {
+      "src": "/images/1920x1080/hero/porbandar-taxi-poster.webp",
+      "alt": "Illustrative image of a white sedan on a coastal road",
+      "width": 1920,
+      "height": 1080
+    },
+    "sections": [
+      {
+        "heading": "A one-way ride suits a clear end point",
+        "paragraphs": [
+          "Choose this when you are getting a drop at a hotel or travelling onward separately. Include the exact drop-off address so we can quote for your trip. One-way fares are based on the round-trip distance. Ask which minimum and additional charges apply to your final quote."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/services/hotel-transfers.webp",
+          "alt": "Illustration of travellers with luggage beside a car at a hotel entrance",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Illustrative hotel transfer",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "A return ride can cover time between stops",
+        "paragraphs": [
+          "For a day trip, ask the driver to wait and confirm your expected return time. If you need the vehicle for multiple days, explain where you will stay overnight and which days are for local travel. Each detail can affect the billable distance or driver allowance."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/hero/gujarat-tour-poster.webp",
+          "alt": "Illustration of a car travelling on a highway through farmland",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Illustrative highway scene in Gujarat"
+        }
+      },
+      {
+        "heading": "Compare complete trip costs",
+        "paragraphs": [
+          "Check the total distance basis, whether a daily minimum applies, and how tolls, waiting and permits are treated. Record what happens if you leave later than planned so you can compare fairly and avoid revisiting the same questions during the trip."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare taxis and pricing",
+        "href": "/taxis"
+      },
+      {
+        "label": "Browse taxi routes",
+        "href": "/routes"
+      }
+    ],
+    "sources": [],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "porbandar-airport-taxi-tips",
+    "title": "Airport Taxi Booking Tips in Porbandar",
+    "category": "Booking Guides",
+    "description": "How to coordinate a Porbandar Airport pickup or drop, from flight details to the meeting point.",
+    "image": {
+      "src": "/images/1920x1080/hero/airport-transfer-poster.webp",
+      "alt": "Illustrative image of a sedan and luggage at a terminal curb",
+      "width": 1920,
+      "height": 1080
+    },
+    "sections": [
+      {
+        "heading": "Use the actual airport on your ticket",
+        "paragraphs": [
+          "Make sure the airport on the itinerary is Porbandar Airport if that is where you want the driver to meet you. If your ticket includes a connecting flight, share the last leg into Porbandar. For a drop-off, follow the airline’s reporting guidance and discuss the desired arrival time with the taxi operator."
+        ]
+      },
+      {
+        "heading": "Send the flight number and luggage count",
+        "paragraphs": [
+          "Give your local landing date and expected time, particularly if you are travelling close to midnight. Share how many passengers and luggage pieces are travelling. If your flight is delayed, update the operator and ask whether your quotation includes a waiting period."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/taxis/fleet/hyundai-creta-wide.webp",
+          "alt": "White Hyundai Creta with its headlights on at dusk",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Hyundai Creta, an SUV option for airport transfers",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Agree where to meet",
+        "paragraphs": [
+          "Choose one recognisable meeting point and keep the business phone number available. Give the driver an arrival update after collecting bags. If someone else is travelling, ask whether it is easier to share the passenger’s contact details after obtaining their consent."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Airport pickup and drop",
+        "href": "/services/airport-transfers"
+      },
+      {
+        "label": "Compare taxis and pricing",
+        "href": "/taxis"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Airports Authority of India · Porbandar Airport",
+        "href": "https://www.aai.aero/airports/contact-us/porbander"
+      }
+    ],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "saurashtra-road-trip-guide",
+    "title": "Saurashtra Road Trip Travel Guide",
+    "category": "Destination Guides",
+    "description": "Put together a flexible road trip linking Porbandar, Dwarka and Somnath, with room for smaller coastal stops.",
+    "image": {
+      "src": "/images/routes/03-somnath-temple.webp",
+      "name": "Somnath Temple",
+      "alt": "Front view of Somnath Temple beside the sea",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080,
+      "hasBlueFrame": true
+    },
+    "sections": [
+      {
+        "heading": "Pick your route around a few anchor towns",
+        "paragraphs": [
+          "Porbandar, Dwarka and Somnath are good starting points for an itinerary that combines coastal travel with temple and heritage visits. Choose where you want to sleep first, then set the order according to the city where your trip needs to end."
+        ],
+        "photo": {
+          "src": "/images/routes/04-dwarkadhish-temple.webp",
+          "alt": "Flag above the carved stone towers of Dwarkadhish Temple",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Dwarkadhish Temple, Dwarka",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Treat smaller stops as separate decisions",
+        "paragraphs": [
+          "Consider Madhavpur if you want to spend time by the coast on the way toward Somnath. Before adding it, ask about current conditions and agree a pickup point. Around each larger town, choose optional stops that can be dropped easily when the group needs more time elsewhere."
+        ]
+      },
+      {
+        "heading": "Give the quote a day-by-day outline",
+        "paragraphs": [
+          "Send the start and finish locations for each day as well as the overnight towns. This helps the operator consider travel days, vehicle fit and whether the same driver can cover the full plan. Keep the latest itinerary in one note and agree who will confirm any mid-trip changes."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Porbandar to Dwarka taxi",
+        "href": "/routes/porbandar-to-dwarka"
+      },
+      {
+        "label": "Porbandar to Somnath taxi",
+        "href": "/routes/porbandar-to-somnath"
+      },
+      {
+        "label": "Plan a custom tour",
+        "href": "/tour-packages"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incredible India · Gujarat itinerary",
+        "href": "https://www.incredibleindia.gov.in/en/trips/trip-listing/gujarat-sojourn-temples-beaches-dessert-retail-therapy-and-history-in-seven-days"
+      },
+      {
+        "label": "Incredible India · Madhavpur",
+        "href": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/porbandar/madhavpur.html"
+      }
+    ],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "sedan-vs-mpv",
+    "title": "Sedan vs MPV: Which Taxi Should You Choose?",
+    "category": "Trip Planning",
+    "description": "Compare the practical differences between a sedan and an MPV before asking for a taxi quote.",
+    "image": {
+      "src": "/images/1920x1080/hero/gujarat-tour-poster.webp",
+      "alt": "Illustrative image of an MPV on a Gujarat highway",
+      "width": 1920,
+      "height": 1080
+    },
+    "sections": [
+      {
+        "heading": "Use your luggage as a deciding factor",
+        "paragraphs": [
+          "A sedan has a separate boot, which can work well when a small group is bringing a few manageable bags. MPVs can offer more flexible cabin layouts, but using every available row can leave limited room behind the last seat. Ask how many suitcases will fit with the requested seating layout."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/taxis/fleet/white-sedan-wide.webp",
+          "alt": "Front and side view of a white sedan parked by a pavement",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Example of a sedan",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Check the actual model and seating",
+        "paragraphs": [
+          "Confirm passenger seats excluding the driver and ask for details about entering the rear seats if necessary. Mention mobility needs, child-seat requirements and luggage that will not compress. The specific car can make more difference than the category name on the quote."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/taxis/fleet/maruti-ertiga-wide.webp",
+          "alt": "White Maruti Suzuki Ertiga parked under trees",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Maruti Suzuki Ertiga, an example of an MPV",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Compare the price for the same journey",
+        "paragraphs": [
+          "Use the same dates and stops to compare quotes. Ask whether the rate, daily minimum or other charges change with the vehicle. If a larger group would need two vehicles, compare that option using the full itinerary and your preferred pickup times."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare taxis and pricing",
+        "href": "/taxis"
+      }
+    ],
+    "sources": [],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "long-distance-taxi-comfort",
+    "title": "Tips for a Comfortable Long-Distance Taxi Journey",
+    "category": "Trip Planning",
+    "description": "Make a longer road journey easier with planned breaks, a clear arrival window and realistic luggage arrangements.",
+    "image": {
+      "src": "/images/1920x1080/hero/gujarat-tour-poster.webp",
+      "alt": "Illustrative image of an MPV on a Gujarat highway",
+      "width": 1920,
+      "height": 1080
+    },
+    "sections": [
+      {
+        "heading": "Set an arrival window and allow for breaks",
+        "paragraphs": [
+          "On an interstate ride, agree on a realistic arrival window rather than packing the schedule with tight connections. Ask the operator how driver breaks and any overnight stop will work. Give it extra thought if the vehicle is taking you straight to an event or travelling with young children."
+        ]
+      },
+      {
+        "heading": "Keep things you need within reach",
+        "paragraphs": [
+          "Set aside a small bag for water, prescription items, chargers and travel documents. Let the operator know about oversized luggage ahead of time so the boot can be arranged without putting loose bags on occupied seats. Mention if anyone needs extra time when getting in or out."
+        ],
+        "photo": {
+          "src": "/images/1920x1080/taxis/fleet/toyota-innova-wide.webp",
+          "alt": "Front view of a dark Toyota Innova",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Toyota Innova, an MPV option for longer journeys",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Keep the itinerary simple to update",
+        "paragraphs": [
+          "Write down the key stops and the final address as well as a backup contact number. Before you leave, have the operator confirm the arrangements for interstate charges and any overnight costs. If you add a stop on the day, agree the new timing and fare implications before detouring."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Outstation taxi service",
+        "href": "/services/outstation-taxi"
+      },
+      {
+        "label": "Porbandar to Delhi",
+        "href": "/routes/porbandar-to-delhi"
+      }
+    ],
+    "sources": [],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "slug": "family-weekend-from-porbandar",
+    "title": "Planning a Family Weekend Trip from Porbandar",
+    "category": "Trip Planning",
+    "description": "Choose a sightseeing base, an easy first day and a flexible return plan for a weekend away.",
+    "image": {
+      "src": "/images/routes/01-porbandar-chopati-beach.webp",
+      "name": "Porbandar Chopati Beach",
+      "alt": "Aerial view of the promenade and sea at Porbandar Chopati Beach",
+      "category": "Tourist Destinations",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080,
+      "hasBlueFrame": true
+    },
+    "sections": [
+      {
+        "heading": "Choose one anchor destination",
+        "paragraphs": [
+          "A weekend can centre on time in Porbandar itself, a temple visit in Dwarka or a stay near Somnath. Think about whether your family would rather spend time in one location or move between stops. If the group includes small children, keeping a flexible arrival afternoon can make the first day easier."
+        ],
+        "photo": {
+          "src": "/images/routes/04-dwarkadhish-temple.webp",
+          "alt": "Flag above the carved stone towers of Dwarkadhish Temple",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Dwarkadhish Temple, Dwarka",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Make a simple first-day plan",
+        "paragraphs": [
+          "For Porbandar, consider Kirti Mandir and a stop at the waterfront. For Dwarka or Somnath, check temple access and decide where you want the driver to pick you up after the visit. Pack a shorter backup itinerary in case someone needs a rest or the group encounters a queue."
+        ],
+        "photo": {
+          "src": "/images/routes/02-kirti-mandir.webp",
+          "alt": "Red and white façade of Kirti Mandir",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Kirti Mandir, Porbandar",
+          "hasBlueFrame": true
+        }
+      },
+      {
+        "heading": "Set a drop point and return window",
+        "paragraphs": [
+          "Before you request a quote, note your accommodation, expected return date and whether the car needs to stay with you. Include passenger and luggage details, especially if your party will share one vehicle. Confirm how you can adjust the plan if you spend longer than expected at one stop."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Plan a custom tour",
+        "href": "/tour-packages"
+      },
+      {
+        "label": "Compare taxis and pricing",
+        "href": "/taxis"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incredible India · Porbandar",
+        "href": "https://www.incredibleindia.gov.in/en/gujarat/porbandar"
+      },
+      {
+        "label": "Gujarat Tourism · Dwarkadhish Temple",
+        "href": "https://gujarattourism.com/tripplanner/details/305"
+      },
+      {
+        "label": "Shree Somnath Trust · Visitor information",
+        "href": "https://somnath.org/faq/"
+      }
+    ],
+    "readingTime": 1,
+    "status": "published",
+    "verification": "editorial",
+    "source": "Gatrar Krupa Taxi Service editorial",
+    "featured": false,
+    "lastUpdated": "2026-12-10"
+  }
+]

@@ -1,0 +1,12 @@
+{% assign field_id = include.prefix | append: '-' | append: include.name %}
+<div class="field">
+  <label for="{{ field_id }}">{{ include.label }}</label>
+  <input id="{{ field_id }}" name="{{ include.name }}" type="{{ include.type | default: 'text' }}"
+    {% if include.value %}value="{{ include.value | escape }}"{% endif %}
+    {% if include.placeholder %}placeholder="{{ include.placeholder | escape }}"{% endif %}
+    {% if include.autocomplete %}autocomplete="{{ include.autocomplete }}"{% endif %}
+    {% if include.maxlength %}maxlength="{{ include.maxlength }}"{% endif %}
+    {% if include.min %}min="{{ include.min }}"{% endif %}
+    {% if include.max %}max="{{ include.max }}"{% endif %}
+    required>
+</div>

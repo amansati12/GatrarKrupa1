@@ -1,0 +1,34 @@
+# Gatrar Krupa Taxi Service on Jekyll
+
+Ruby and Bundler build the pages, and browser JavaScript handles the slider, forms, filters, fare calculator, gallery and motion. The optional live Google Reviews endpoint runs in a Cloudflare Pages Function.
+
+## Build and preview
+
+Open this directory in a terminal. Use Ruby 3.4 with RubyGems and a native compiler toolchain. On Windows, the RubyInstaller Devkit supplies the compiler.
+
+~~~sh
+bundle install
+bundle exec jekyll build --strict_front_matter
+bundle exec jekyll serve --host 127.0.0.1 --port 4000
+~~~
+
+The build writes the static website to `_site/`. If Bundler on Windows reports an invalid `RUBYOPT` switch from a Ruby installation path containing spaces, use `ruby -rbundler/setup -S jekyll` followed by the same `build` or `serve` arguments.
+
+## Edit the site
+
+- `pages/` contains the page templates and SEO front matter.
+- `_layouts/` and `_includes/` contain shared layout, navigation, booking, gallery and blog markup.
+- `_data/blog.json` contains the travel guides. Each guide has a corresponding front-matter file under `pages/blog/` for its URL and metadata.
+- `_data/` also contains the public gallery, vehicle rates, route and navigation records, and featured testimonials.
+- `assets/css/` and `assets/js/` contain the theme and browser interactions. `images/` and `videos/` contain the site imagery and slider video.
+
+## Cloudflare Pages preview
+
+Run these commands from this directory after building Jekyll. The local preview serves `_site/`, the redirects and the Reviews Function.
+
+~~~sh
+npm ci
+npx --yes wrangler@4.173.0 pages dev _site --port 4177 --ip 127.0.0.1
+~~~
+
+The optional Google feed reads `GOOGLE_PLACES_API_KEY` and `GOOGLE_PLACE_ID` from the Function environment. Set those in the Pages project or a local `.dev.vars` file. On a static host, set `live_google_reviews: false` in `_config.yml` to hide the live feedback controls. The supplied review excerpts and Business Profile links work independently of this feed.

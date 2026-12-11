@@ -1,0 +1,34 @@
+<div id="fare-calculator" class="panel fare-shell">
+  <div class="quick-heading">
+    {% include calculator-icon.html %}
+    <div><h2>Estimate your taxi fare</h2><p>Enter an approximate distance to see how the fare is calculated.</p></div>
+  </div>
+  <div class="split no-gap-top">
+    <form class="form-grid" data-fare-calculator>
+      <label class="field">Vehicle
+        <select name="vehicle">
+          {% for vehicle in site.data.vehicles %}
+          {% assign rate = vehicle.approvedRate | default: vehicle.historicalRate %}
+          {% if rate != nil %}
+          <option value="{{ vehicle.slug }}" data-rate="{{ rate }}" data-minimum="{{ vehicle.minimumDailyKm }}" data-approved="{% if vehicle.approvedRate %}true{% else %}false{% endif %}" data-fees='{{ vehicle.fixedFees | jsonify | escape }}' {% if include.vehicle == vehicle.slug %}selected{% endif %}>{{ vehicle.title | escape }}</option>
+          {% endif %}
+          {% endfor %}
+        </select>
+      </label>
+      <label class="field">Trip type
+        <select name="trip">{% for trip in site.data.trip_types %}<option>{{ trip }}</option>{% endfor %}</select>
+      </label>
+      <label class="field"><span data-distance-label>One-way distance (km)</span><input name="distance" type="number" required min="0.01" max="25000" step="0.01" placeholder="e.g. 200"></label>
+      <label class="field">Travel days<input name="days" type="number" required value="1" min="1" max="90"></label>
+      <label class="field form-wide" data-round-trip hidden>Distance refers to
+        <select name="basis"><option value="one-way">One-way distance (doubled for the round trip)</option><option value="total">Total round-trip distance</option></select>
+      </label>
+      <p class="form-wide note" data-one-way>One-way fares are based on the round-trip distance.</p>
+      <div class="form-wide"><button class="btn primary" type="submit">Calculate estimate {% include arrow-up-right.html %}</button></div>
+    </form>
+    <div class="fare-result" aria-live="polite">
+      <h3>What the estimate covers</h3>
+      <p>Distance and vehicle rate, plus any confirmed charges configured for the trip. Ask for an itemised final quote for tolls, parking, waiting and other extras.</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,37 @@
+assets:
+  coast:
+    desktop: /images/hero/porbandar-taxi-poster.webp
+    mobile: /images/hero/porbandar-taxi-mobile.webp
+  highway:
+    desktop: /images/hero/gujarat-tour-poster.webp
+    mobile: /images/hero/gujarat-tour-mobile.webp
+  transfer:
+    desktop: /images/hero/airport-transfer-poster.webp
+    mobile: /images/hero/airport-transfer-mobile.webp
+  porbandar:
+    desktop: /images/routes/01-porbandar-chopati-beach.webp
+
+sections:
+  blog: porbandar
+  book-now: transfer
+  contact-us: porbandar
+  drivers: transfer
+  gallery: porbandar
+  routes: highway
+  services: transfer
+  taxis: highway
+  testimonials: highway
+  tour-packages: highway
+
+pages:
+  /routes/porbandar-to-somnath: coast
+  /services/city-sightseeing: coast
+  /services/local-taxi: coast
+  /services/outstation-taxi: highway
+  /blog/porbandar-to-dwarka-travel-guide: highway
+  /blog/porbandar-to-somnath-road-trip: coast
+  /blog/places-to-visit-porbandar: coast
+  /blog/dwarka-somnath-religious-tour: highway
+  /blog/one-way-vs-round-trip-taxi: highway
+  /blog/porbandar-airport-taxi-tips: transfer
+  /blog/long-distance-taxi-comfort: coast

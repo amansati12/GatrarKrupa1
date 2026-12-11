@@ -1,0 +1,68 @@
+---
+permalink: "/blog.html"
+path_name: "/blog"
+section: "blog"
+title: "Porbandar Travel Blog | Gatrar Krupa Taxi Service"
+in_sitemap: true
+description: "Original Porbandar and Gujarat travel guides, route planning articles and practical advice for booking a taxi."
+social_title: "Porbandar Travel Blog"
+social_type: "website"
+social_image: "/images/1920x1080/hero/porbandar-taxi-poster.webp"
+social_alt: "Illustrative white sedan on a coastal road"
+---
+<section class="page-hero">
+  <div class="shell page-hero-body">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumbs">
+        <li><a href="{{ site.baseurl }}/">Home</a></li>
+        <li><svg aria-hidden="true" class="lucide lucide-chevron-right" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg><span aria-current="page">The Porbandar travel journal</span></li>
+      </ol>
+    </nav>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gatrarkrupa.com/"},{"@type":"ListItem","position":2,"name":"The Porbandar travel journal"}]}</script>
+    <div>
+      <div>
+        <p class="eyebrow light">Travel Blog</p>
+        <h1>The Porbandar travel journal</h1>
+        <p class="page-lead">Original Porbandar and Gujarat travel guides, route planning articles and practical advice for booking a taxi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% assign featured = site.data.blog | where: 'featured', true | first %}
+{% if featured %}
+<section class="section compact surface">
+  <div class="shell split">
+    {% if featured.image %}
+    <div>
+      {% include blog-photo.html photo=featured.image %}
+      {% include media-credit.html media=featured.image %}
+    </div>
+    {% endif %}
+    <div class="split-copy">
+      <p class="eyebrow">Featured · {{ featured.readingTime }} min read</p>
+      <h2>{{ featured.title | escape }}</h2>
+      <p>{{ featured.description | escape }}</p>
+      <a class="btn primary" href="{{ '/blog/' | append: featured.slug | relative_url }}">Read the guide {% include arrow-up-right.html %}</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+<section class="section shell" data-directory="article">
+  <div class="section-title">
+    <div>
+      <h2>All travel guides</h2>
+    </div>
+  </div>
+  <div class="directory-filters">
+    <label class="field filter-search">Search articles<input name="query" placeholder="e.g. airport" type="search" value=""/></label>
+    <label class="field">Blog category<select name="category"><option selected="" value="">All categories</option><option>Booking Guides</option><option>Destination Guides</option><option>Trip Planning</option></select></label>
+    <button class="btn outline" type="button">Clear filters</button>
+  </div>
+  <p aria-live="polite" class="result-count">12 articles</p>
+  <div class="card-grid" data-directory-grid="">
+    {% for article in site.data.blog %}{% include article-card.html article=article %}{% endfor %}
+  </div>
+  {% include pagination.html %}
+  {% include directory-empty.html kind="article" %}
+</section>
+{% include booking-cta.html %}

@@ -1,0 +1,72 @@
+[
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "About Us",
+    "href": "/about-us",
+    "children": [
+      {
+        "label": "About Us",
+        "href": "/about-us"
+      },
+      {
+        "label": "Our Services",
+        "href": "/services"
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery"
+      }
+    ]
+  },
+  {
+    "label": "Drivers",
+    "href": "/drivers"
+  },
+  {
+    "label": "Routes",
+    "href": "/routes"
+  },
+  {
+    "label": "Taxis & Pricing",
+    "href": "/taxis"
+  },
+  {
+    "label": "Tour Packages",
+    "href": "/tour-packages"
+  },
+  {
+    "label": "Reviews",
+    "href": "/testimonials",
+    "children": [
+      {
+        "label": "Testimonials",
+        "href": "/testimonials"
+      },
+      {
+        "label": "Google Reviews",
+        "href": "/google-reviews"
+      }
+    ]
+  },
+  {
+    "label": "Blog",
+    "href": "/blog"
+  },
+  {
+    "label": "Contact Us",
+    "href": "/contact-us",
+    "children": [
+      {
+        "label": "Contact Us",
+        "href": "/contact-us"
+      },
+      {
+        "label": "FAQ",
+        "href": "/faq"
+      }
+    ]
+  }
+]

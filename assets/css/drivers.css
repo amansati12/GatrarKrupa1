@@ -1,0 +1,141 @@
+/* Portraits lead the Drivers directory. Motion stays inside each frame. */
+.drivers-directory {
+  background:
+    radial-gradient(ellipse at 100% 0%, #ffdf8d4d, transparent 560px),
+    linear-gradient(180deg, var(--canvas) 0%, #fff 690px);
+  padding-bottom: clamp(38px, 5vw, 73px);
+}
+.drivers-directory > .shell, .drivers-banner > .shell { max-width: 1216px; }
+.drivers-banner {
+  padding-block: clamp(16px, 1.5vw, 22px);
+  margin-bottom: clamp(16px, 1.6vw, 23px);
+}
+.drivers-banner .breadcrumbs { margin-bottom: clamp(10px, 1.4vw, 19px); }
+.drivers-banner .breadcrumbs [aria-current] { font-weight: 680; }
+.drivers-intro h1 {
+  margin: 0;
+  font-size: clamp(2.35rem, 4.45vw, 4.15rem);
+  font-weight: 700;
+  line-height: 1.04;
+}
+.drivers-intro-lead {
+  margin: 10px 0 0;
+  color: var(--inverse-muted);
+  font-size: clamp(.94rem, 1.3vw, 1.1rem);
+}
+.drivers-directory .driver-grid {
+  align-items: stretch;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(13px, 1.9vw, 26px);
+}
+.drivers-directory .driver-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 9px;
+  box-shadow: 0 12px 32px #223f670d, 0 2px 5px #172e4d09;
+  overflow: hidden;
+  transition: box-shadow 200ms ease, border-color 200ms ease;
+}
+.drivers-directory .driver-card:is(:hover, :focus-within) {
+  border-color: #c18b21;
+  box-shadow: 0 14px 31px #1b467a19, 0 2px 5px #172e4d0d;
+}
+.drivers-directory .driver-card :is(.driver-portrait, .card-media) {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.68;
+  border-radius: 9px;
+}
+.drivers-directory .driver-portrait img { object-position: center top; transform: none; }
+.drivers-directory .driver-card-copy {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(11px, 1.25vw, 19px) clamp(8px, 1vw, 14px) clamp(8px, 1.05vw, 15px);
+}
+.drivers-directory .driver-card-copy h3 {
+  font-size: clamp(1.24rem, 1.9vw, 1.64rem);
+  letter-spacing: -.045em;
+  text-wrap: initial;
+}
+.drivers-directory .driver-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.drivers-directory .driver-demo-tag {
+  position: static;
+  color: var(--ink);
+  background: var(--gold-pale);
+  border-color: #e6cd8d;
+  font-size: .66rem;
+  font-weight: 680;
+  line-height: 1.3;
+  border-radius: 5px;
+  padding: 4px 6px;
+}
+.drivers-directory .driver-card-copy .driver-specialty { margin-top: 7px; }
+.drivers-directory .driver-card-copy > p:not(.driver-specialty) { margin: 7px 0 12px; }
+.drivers-directory .driver-details {
+  display: grid;
+  gap: 5px;
+  margin-top: auto;
+  padding-top: 9px;
+}
+.drivers-directory .driver-card-copy .text-link { margin-top: auto; padding-top: 8px; }
+
+.drivers-pickup {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .91fr);
+  align-items: center;
+  gap: clamp(18px, 4.4vw, 62px);
+  margin-top: clamp(25px, 4vw, 54px);
+  padding: clamp(18px, 3.15vw, 42px);
+  color: var(--inverse-muted);
+  background: linear-gradient(112deg, var(--deep), var(--brand-secondary));
+  border-radius: 14px;
+}
+.drivers-pickup h2 {
+  color: #fff;
+  font-size: clamp(1.6rem, 2.9vw, 2.55rem);
+  margin: 0;
+}
+.drivers-pickup p { margin: 7px 0 14px; }
+.drivers-pickup :focus-visible { outline-color: var(--brand-gold-light); }
+.drivers-pickup-list {
+  list-style: none;
+  display: grid;
+  gap: 7px;
+  padding: 0;
+  margin: 0;
+}
+.drivers-pickup-list li {
+  display: grid;
+  grid-template-columns: 19px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+  font-size: .85rem;
+  padding: 5px 0;
+}
+.drivers-pickup-list li + li { border-top: 1px solid #d2e2ff30; padding-top: 10px; }
+.drivers-pickup-list svg { color: var(--brand-gold-light); margin-top: 2px; }
+.drivers-pickup-list strong { color: #fff; }
+.drivers-pickup-list span { display: block; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .drivers-directory .driver-card:hover .driver-portrait img {
+    transform: scale(1.035);
+    transform-origin: center top;
+  }
+}
+@media (max-width: 800px) {
+  .drivers-pickup { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .drivers-directory .driver-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 550px) {
+  .drivers-directory .driver-grid { grid-template-columns: minmax(0, 1fr); }
+}

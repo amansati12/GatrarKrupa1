@@ -1,0 +1,40 @@
+---
+permalink: "/gallery.html"
+path_name: "/gallery"
+section: "gallery"
+title: "Porbandar Travel Photo Gallery | Gatrar Krupa Taxi Service"
+in_sitemap: true
+description: "See photos of our vehicles, Porbandar and popular destinations for trips from the city."
+social_title: "Porbandar Travel Photo Gallery"
+social_type: "website"
+social_image: "/images/1920x1080/hero/porbandar-taxi-poster.webp"
+social_alt: "Illustrative white sedan on a coastal road"
+---
+<section class="page-hero">
+  <div class="shell page-hero-body">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumbs">
+        <li><a href="{{ site.baseurl }}/">Home</a></li>
+        <li><svg aria-hidden="true" class="lucide lucide-chevron-right" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg><span aria-current="page">Our fleet and destinations</span></li>
+      </ol>
+    </nav>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gatrarkrupa.com/"},{"@type":"ListItem","position":2,"name":"Our fleet and destinations"}]}</script>
+    <div>
+      <div>
+        <p class="eyebrow light">Travel Gallery</p>
+        <h1>Our fleet and destinations</h1>
+        <p class="page-lead">See photos of our vehicles, Porbandar and popular destinations for trips from the city.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section shell" data-gallery="">
+  <div class="directory-filters">
+    <label class="field">Image category<select name="category"><option selected="" value="">All photos</option><option>Our Cars</option><option>Tourist Destinations</option><option>Religious Tours</option></select></label>
+  </div>
+  <div class="card-grid">
+    {% for photo in site.data.gallery %}{% include gallery-card.html photo=photo %}{% endfor %}
+  </div>
+  {% include lightbox.html %}
+</section>
+{% include booking-cta.html %}

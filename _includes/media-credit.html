@@ -1,0 +1,7 @@
+{% if include.media.credit %}
+  <small class="credit">
+    <a href="{{ include.media.source | escape }}" target="_blank" rel="noopener noreferrer">{{ include.media.credit | escape }}</a>
+    {% if include.media.license %} · <a href="{{ include.media.license | escape }}" target="_blank" rel="noopener noreferrer">Creative Commons</a>{% endif %}
+    · Resized
+  </small>
+{% endif %}

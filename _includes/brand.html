@@ -1,0 +1,2 @@
+{% assign logo = site.data.business.logo %}
+<a class="brand" href="{{ '/' | relative_url }}"><img alt="{{ site.title | escape }}" class="brand-logo" decoding="async" height="{{ logo.height }}" src="{{ logo.src | relative_url }}" width="{{ logo.width }}" {% if include.lazy %}loading="lazy"{% endif %}></a>

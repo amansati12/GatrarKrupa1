@@ -1,0 +1,6 @@
+<fieldset class="trip-pills">
+  <legend class="sr-only">Trip type</legend>
+  {% for trip in site.data.trip_types %}
+  <label><input name="trip" type="radio" value="{{ trip }}" {% if forloop.first %}checked{% endif %}><span>{{ trip }}</span></label>
+  {% endfor %}
+</fieldset>

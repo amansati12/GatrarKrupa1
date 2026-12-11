@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "porbandar-to-dwarka",
+    "title": "Porbandar to Dwarka",
+    "destination": "Dwarka",
+    "categories": [
+      "Gujarat Routes",
+      "Religious Routes",
+      "Tourist Destinations"
+    ],
+    "description": "Plan a private taxi enquiry from Porbandar to Dwarka. Share your darshan plans, the stops you would like to make and whether you need the car for the return journey.",
+    "attractions": [
+      "Dwarkadhish Temple",
+      "Gomti Ghat",
+      "Rukmini Devi Temple"
+    ],
+    "tip": "Check temple schedules and confirm the closest practical drop-off point. Let the driver know if you want to include an additional stop before returning.",
+    "featured": true,
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com",
+    "image": {
+      "src": "/images/routes/04-dwarkadhish-temple.webp",
+      "name": "Dwarkadhish Temple",
+      "alt": "Carved stone towers and flag at Dwarkadhish Temple",
+      "category": "Religious Tours",
+      "fit": "contain"
+    }
+  },
+  {
+    "slug": "porbandar-to-somnath",
+    "title": "Porbandar to Somnath",
+    "destination": "Somnath",
+    "categories": [
+      "Gujarat Routes",
+      "Religious Routes",
+      "Tourist Destinations"
+    ],
+    "description": "Arrange a taxi enquiry from Porbandar to Somnath and discuss pickup, temple visits and any coastal stops in advance.",
+    "attractions": [
+      "Somnath Temple",
+      "Bhalka Tirth",
+      "Triveni Sangam"
+    ],
+    "tip": "Decide whether you would like a direct transfer or time for stops along the coast. Agree the waiting and pickup arrangements for the temple visit.",
+    "featured": true,
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com",
+    "image": {
+      "src": "/images/routes/03-somnath-temple.webp",
+      "name": "Somnath Temple",
+      "alt": "Front view of Somnath Temple beside the sea",
+      "category": "Religious Tours",
+      "fit": "contain"
+    }
+  },
+  {
+    "slug": "porbandar-to-haridwar",
+    "title": "Porbandar to Haridwar",
+    "destination": "Haridwar",
+    "categories": [
+      "Religious Routes",
+      "Interstate Routes"
+    ],
+    "description": "Enquire about a long-distance road journey from Porbandar to Haridwar. Discuss overnight stops, breaks and the planned return before finalising a quote.",
+    "attractions": [
+      "Har Ki Pauri",
+      "Ganga ghats"
+    ],
+    "tip": "Confirm the multi-day schedule, state permits, driver allowance and your hotel drop-off before travel.",
+    "featured": true,
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com",
+    "image": {
+      "src": "/images/routes/09-maya-devi-temple-haridwar.webp",
+      "name": "Maya Devi Temple, Haridwar",
+      "alt": "Red facade and temple spires at Maya Devi Temple in Haridwar",
+      "category": "Religious Tours",
+      "fit": "contain"
+    }
+  },
+  {
+    "slug": "porbandar-to-delhi",
+    "title": "Porbandar to Delhi",
+    "destination": "Delhi",
+    "categories": [
+      "Interstate Routes",
+      "Tourist Destinations"
+    ],
+    "description": "Request a personalised quote for an interstate transfer from Porbandar to Delhi. Include your final address and any stops so the quotation reflects the full journey.",
+    "attractions": [
+      "India Gate",
+      "Humayun’s Tomb"
+    ],
+    "tip": "Give the team the precise drop address and time constraints. Ask how parking, interstate charges and breaks will be handled.",
+    "featured": true,
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com",
+    "image": {
+      "src": "/images/routes/05-india-gate.webp",
+      "name": "India Gate, New Delhi",
+      "alt": "India Gate viewed from the front in New Delhi",
+      "category": "Tourist Destinations",
+      "fit": "contain"
+    }
+  }
+]

@@ -1,0 +1,114 @@
+.reviews-page .reviews-intro {
+  padding-block: clamp(25px, 4vw, 53px) clamp(20px, 3.2vw, 39px);
+  margin-bottom: clamp(16px, 2.5vw, 32px);
+}
+.reviews-intro .breadcrumbs { margin-bottom: clamp(12px, 1.7vw, 23px); }
+.reviews-intro .breadcrumbs [aria-current] { font-weight: 700; }
+.reviews-intro h1 { font-size: clamp(2.2rem, 4.9vw, 4.55rem); margin: 0; line-height: 1.05; }
+.reviews-intro p { color: var(--inverse-muted); margin: 9px 0 0; font-size: clamp(.92rem, 1.3vw, 1.1rem); }
+.review-feature-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: clamp(13px, 2.4vw, 30px);
+  align-items: stretch;
+}
+.review-feature {
+  padding: clamp(16px, 3.1vw, 41px);
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, var(--gold-pale), #ffffff 76%);
+  border-radius: 13px;
+  min-width: 0;
+}
+.review-feature h2 {
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  margin: 4px 0 10px;
+}
+.review-feature .actions { margin-top: 13px; }
+.review-feature p { margin: 9px 0 0; }
+.review-feature .review-snapshot-source { font-size: .85rem; color: var(--muted); }
+.review-score {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+.review-score > strong {
+  font: 700 clamp(2.2rem, 5.1vw, 4.1rem)/1 var(--heading);
+  letter-spacing: -.07em;
+  color: var(--ink);
+}
+.review-score > span:last-child { font-weight: 680; color: var(--ink); }
+.review-stars { display: inline-flex; align-items: center; gap: 2px; color: var(--brand-gold-edge); }
+.review-score .review-stars svg { width: clamp(15px, 1.7vw, 22px); height: auto; }
+.review-photo { margin: 0; display: flex; flex-direction: column; min-width: 0; }
+.review-photo-frame {
+  position: relative;
+  min-height: 240px;
+  flex: 1;
+  border-radius: 13px;
+  background: var(--blue-pale);
+  overflow: hidden;
+}
+.review-photo-frame img { object-fit: cover; object-position: center top; }
+.review-photo figcaption { margin-top: 7px; color: var(--muted); font-size: .76rem; }
+.review-feature.intro-quote {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(134deg, var(--deep), var(--brand-secondary));
+  color: var(--inverse-muted);
+  border-color: var(--brand-primary);
+}
+.review-feature.intro-quote h2 { color: #fff; }
+.review-feature.intro-quote > p { color: var(--inverse-muted); }
+.review-feature.intro-quote .panel {
+  color: inherit;
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  padding: 12px 0 0;
+}
+.review-feature.intro-quote .panel svg { color: var(--brand-gold-light); }
+.review-feature.intro-quote blockquote > p { font: 520 clamp(1.04rem, 1.8vw, 1.45rem)/1.4 var(--heading); letter-spacing: -.025em; color: white; }
+.review-feature.intro-quote blockquote > footer { font-size: .83rem; margin-top: 8px; }
+.review-feature.intro-quote .text-link { color: var(--brand-gold-light); }
+.review-feature.intro-quote .icon-btn { color: #fff; border-color: #9bb0d4; }
+.review-feature.intro-quote :focus-visible { outline-color: var(--brand-gold-light); }
+.review-excerpt-grid { gap: clamp(12px, 2vw, 24px); }
+.review-excerpt {
+  padding: clamp(13px, 2vw, 25px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  box-shadow: 0 5px 18px #112b4c0b;
+}
+.review-author { display: flex; align-items: start; gap: 9px; }
+.review-author h3 { margin: 0; font-size: clamp(1.09rem, 1.85vw, 1.32rem); line-height: 1.15; }
+.review-author p { color: var(--muted); font-size: .77rem; line-height: 1.35; margin: 3px 0 0; }
+.review-initials {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  height: 36px;
+  color: var(--deep);
+  background: var(--gold-pale);
+  border-radius: 50%;
+  font: 700 .78rem/1 var(--heading);
+}
+.review-excerpt blockquote { border-left: 2px solid var(--brand-gold); padding-left: 10px; overflow-wrap: anywhere; }
+.review-excerpt blockquote p { margin: 0; font-size: .9rem; }
+.review-after { margin-top: 20px; }
+.reviews-page .section { padding-block: clamp(26px, 4.5vw, 65px); }
+.reviews-page .review-feature-grid + .section { padding-top: clamp(30px, 4vw, 59px); }
+
+@media (max-width: 760px) {
+  .review-feature-grid { grid-template-columns: minmax(0, 1fr); }
+  .review-photo-frame { min-height: 0; aspect-ratio: 2 / 1; width: 100%; }
+  .review-feature.intro-quote .panel { padding-top: 8px; }
+}
+@media (max-width: 495px) {
+  .review-excerpt-grid { grid-template-columns: minmax(0, 1fr); }
+  .review-feature .actions .btn { min-height: 44px; }
+}

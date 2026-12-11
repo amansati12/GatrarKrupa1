@@ -1,0 +1,13 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- assign listed = site.pages | where: "in_sitemap", true %}
+  {%- for item in listed %}
+  <url>
+    <loc>{{ item.path_name | absolute_url | xml_escape }}</loc>
+    {% if item.last_modified %}<lastmod>{{ item.last_modified }}</lastmod>{% endif %}
+  </url>
+  {%- endfor %}
+</urlset>

@@ -1,0 +1,8 @@
+---
+layout: null
+---
+User-Agent: *
+{% if site.indexable %}Allow: /
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+{% else %}Disallow: /
+{% endif %}

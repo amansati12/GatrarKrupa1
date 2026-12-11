@@ -1,0 +1,56 @@
+<form class="booking-form panel" method="post" novalidate data-enquiry="booking"{% if include.vehicle %} data-preferred-vehicle="{{ include.vehicle | escape }}"{% endif %}>
+  <ol class="steps" aria-label="Booking progress">
+    <li aria-current="step" data-done="false"><span>1</span><b>Trip type</b></li>
+    <li data-done="false"><span>2</span><b>Journey details</b></li>
+    <li data-done="false"><span>3</span><b>Vehicle</b></li>
+    <li data-done="false"><span>4</span><b>Contact details</b></li>
+    <li data-done="false"><span>5</span><b>Review &amp; send</b></li>
+  </ol>
+  <h2 tabindex="-1">Trip type</h2>
+  <p class="note mb-3" data-booking-note>One-way fares are based on the round-trip distance.</p>
+  <div data-booking-step>
+    {% include trip-pills.html %}
+  </div>
+  <div data-booking-step hidden>
+    <div class="form-grid">
+      {% include field.html prefix="booking" name="pickup" label="Pickup location" placeholder="City, street or landmark" value="Porbandar" maxlength=140 %}
+      {% include field.html prefix="booking" name="drop" label="Drop location" placeholder="City, street or landmark" maxlength=140 %}
+      {% include field.html prefix="booking" name="date" label="Journey date" type="date" %}
+      {% include field.html prefix="booking" name="time" label="Journey time (IST)" type="time" %}
+      <template data-return-field>{% include field.html prefix="booking" name="returnDate" label="Return date" type="date" %}</template>
+      {% include field.html prefix="booking" name="passengers" label="Passengers" type="number" min=1 max=99 value=1 %}
+    </div>
+  </div>
+  <div data-booking-step hidden>
+    <div class="field">
+      <label for="booking-vehicle">Preferred vehicle</label>
+      <select id="booking-vehicle" name="vehicle">
+        <option>Help me choose</option>
+        {% for vehicle in site.data.vehicles %}<option>{{ vehicle.title | escape }}</option>{% endfor %}
+      </select>
+    </div>
+  </div>
+  <div data-booking-step hidden>
+    <div class="form-grid">
+      {% include field.html prefix="booking" name="name" label="Customer name" maxlength=80 autocomplete="name" %}
+      {% include field.html prefix="booking" name="phone" label="Mobile number" maxlength=24 autocomplete="tel" type="tel" placeholder="+91" %}
+      <div class="form-wide field">
+        <label for="booking-notes">Additional requirements (optional)</label>
+        <textarea name="notes" id="booking-notes" rows="3" maxlength="500" placeholder="Luggage, flight number, stops or access needs"></textarea>
+      </div>
+    </div>
+  </div>
+  <div data-booking-step hidden>
+    <dl class="summary"></dl>
+    <label class="consent"><input id="booking-consent" name="consent" type="checkbox" required> I agree to share these details with Gatrar Krupa Taxi Service via WhatsApp.</label>
+    <p class="note">Review and send the message in WhatsApp. The team will confirm the fare and availability directly.</p>
+  </div>
+  <div class="form-actions">
+    <button class="btn outline" type="button" data-booking-back hidden>← Back</button>
+    <button class="btn primary" type="submit" disabled>
+      <span data-booking-submit>Continue</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+    </button>
+  </div>
+  <noscript><p class="note">Please <a href="{{ site.data.business.phone.href }}">call to book a taxi</a> when JavaScript is disabled.</p></noscript>
+</form>

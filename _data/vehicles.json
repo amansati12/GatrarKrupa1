@@ -1,0 +1,152 @@
+[
+  {
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com/G_Cars.html",
+    "slug": "toyota-etios",
+    "title": "Toyota Etios",
+    "category": "Sedan",
+    "historicalRate": 10,
+    "legacySeats": "Previously listed as 4 seats. Confirm passenger capacity for your trip.",
+    "image": {
+      "src": "/images/taxis/etios.webp",
+      "alt": "Representative photo of a Toyota Etios",
+      "credit": "Lingeswaran Marimuthukumar",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Etios_(5989331111).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "fit": "contain"
+    },
+    "representativeImage": true,
+    "trips": [
+      "City rides",
+      "Transfers",
+      "Outstation trips"
+    ],
+    "description": "A sedan option for city pickups, transfers and outstation rides. Share your passenger count and luggage so the team can check the fit."
+  },
+  {
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com/G_Cars.html",
+    "slug": "swift-dzire",
+    "title": "Maruti Suzuki Swift Dzire",
+    "category": "Sedan",
+    "historicalRate": 10,
+    "legacySeats": "Previously listed as 4 seats. Confirm passenger capacity for your trip.",
+    "image": {
+      "src": "/images/taxis/dzire.webp",
+      "alt": "Representative photo of a Maruti Suzuki Swift Dzire",
+      "credit": "Aman Gupta",
+      "source": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Swift_Dzire.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fit": "contain"
+    },
+    "representativeImage": true,
+    "trips": [
+      "City rides",
+      "Transfers",
+      "Outstation trips"
+    ],
+    "description": "A sedan to enquire about for errands around Porbandar, a station pickup or a point-to-point ride across Gujarat."
+  },
+  {
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com/G_Cars.html",
+    "slug": "maruti-ertiga",
+    "title": "Maruti Suzuki Ertiga",
+    "category": "MPV",
+    "historicalRate": 12,
+    "legacySeats": "Earlier listings give different seat counts. Confirm passenger capacity excluding the driver.",
+    "image": {
+      "src": "/images/taxis/fleet/maruti-ertiga-wide.webp",
+      "alt": "White Maruti Suzuki Ertiga parked under trees",
+      "fit": "contain"
+    },
+    "featured": true,
+    "trips": [
+      "Family trips",
+      "Transfers",
+      "Outstation trips"
+    ],
+    "description": "An MPV option for groups and family journeys. Ask the team to confirm the available seating layout and boot space together."
+  },
+  {
+    "status": "published",
+    "verification": "approved",
+    "source": "Vehicle photos supplied by the business",
+    "slug": "hyundai-creta",
+    "title": "Hyundai Creta",
+    "category": "SUV",
+    "image": {
+      "src": "/images/taxis/fleet/hyundai-creta-wide.webp",
+      "alt": "White Hyundai Creta at dusk",
+      "fit": "contain"
+    },
+    "featured": true,
+    "trips": [
+      "City rides",
+      "Transfers",
+      "Outstation trips"
+    ],
+    "description": "Enquire about the Creta for a local pickup or a longer drive from Porbandar."
+  },
+  {
+    "status": "published",
+    "verification": "approved",
+    "source": "Vehicle photos supplied by the business",
+    "slug": "toyota-innova",
+    "title": "Toyota Innova",
+    "category": "MPV",
+    "image": {
+      "src": "/images/taxis/fleet/toyota-innova-wide.webp",
+      "alt": "Front of a dark Toyota Innova",
+      "fit": "contain"
+    },
+    "trips": [
+      "Family trips",
+      "Transfers",
+      "Outstation trips"
+    ],
+    "description": "Ask about the Innova for family travel, with seating and luggage space confirmed for your group."
+  },
+  {
+    "status": "published",
+    "verification": "approved",
+    "source": "Vehicle photos supplied by the business",
+    "slug": "force-traveller",
+    "title": "Force Traveller",
+    "category": "Minibus",
+    "image": {
+      "src": "/images/taxis/fleet/force-traveller-wide.webp",
+      "alt": "White Force Traveller minibus from the front and side",
+      "fit": "contain"
+    },
+    "trips": [
+      "Group transfers",
+      "Pilgrimage trips",
+      "Outstation trips"
+    ],
+    "description": "Share your group size and stops to get a Traveller quote for a transfer or group outing."
+  },
+  {
+    "status": "published",
+    "verification": "approved",
+    "source": "Vehicle photos supplied by the business",
+    "slug": "force-urbania",
+    "title": "Force Urbania",
+    "category": "Minibus",
+    "image": {
+      "src": "/images/taxis/fleet/force-urbania-wide.webp",
+      "alt": "Dark grey Force Urbania minibus from the side",
+      "fit": "contain"
+    },
+    "featured": true,
+    "trips": [
+      "Group transfers",
+      "Family tours",
+      "Outstation trips"
+    ],
+    "description": "Enquire about the Urbania for group travel. Share your itinerary, passenger count and luggage for a quote."
+  }
+]

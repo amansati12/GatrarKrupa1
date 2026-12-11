@@ -1,0 +1,11 @@
+{% assign photo = include.photo %}
+<div class="gallery-card" data-category="{{ photo.category | escape }}">
+  <button aria-label="Enlarge {{ photo.name | escape }}" type="button">
+    <div class="card-media full-photo gallery-photo-media">
+      <img class="fill-image" alt="{{ photo.media.alt | escape }}" src="{{ photo.media.src | relative_url }}"
+           width="{{ photo.media.width }}" height="{{ photo.media.height }}" loading="lazy" decoding="async">
+    </div>
+    <strong>{{ photo.name | escape }}</strong>
+  </button>
+  {% include media-credit.html media=photo.media %}
+</div>

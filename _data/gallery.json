@@ -1,0 +1,196 @@
+[
+  {
+    "name": "Maruti Suzuki Ertiga",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/maruti-ertiga-wide.webp",
+      "alt": "White Maruti Suzuki Ertiga parked under trees",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Hyundai Creta",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/hyundai-creta-wide.webp",
+      "alt": "White Hyundai Creta at dusk",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Toyota Innova",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/toyota-innova-wide.webp",
+      "alt": "Front of a dark Toyota Innova",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Force Traveller",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/force-traveller-wide.webp",
+      "alt": "White Force Traveller minibus from the front and side",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Force Urbania",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/force-urbania-wide.webp",
+      "alt": "Dark grey Force Urbania minibus from the side",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "White Maruti Suzuki sedan",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/maruti-suzuki-sedan-wide.webp",
+      "alt": "White Maruti Suzuki sedan with two people beside it",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "White sedan, side view",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/white-sedan-wide.webp",
+      "alt": "Side of a white sedan parked by the road",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Porbandar Chopati Beach",
+    "category": "Tourist Destinations",
+    "media": {
+      "src": "/images/routes/01-porbandar-chopati-beach.webp",
+      "name": "Porbandar Chopati Beach",
+      "alt": "Aerial view of the promenade and sea at Porbandar Chopati Beach",
+      "category": "Tourist Destinations",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Kirti Mandir, Porbandar",
+    "category": "Tourist Destinations",
+    "media": {
+      "src": "/images/routes/02-kirti-mandir.webp",
+      "name": "Kirti Mandir, Porbandar",
+      "alt": "Red and white entrance to Kirti Mandir in Porbandar",
+      "category": "Tourist Destinations",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Somnath Temple",
+    "category": "Religious Tours",
+    "media": {
+      "src": "/images/routes/03-somnath-temple.webp",
+      "name": "Somnath Temple",
+      "alt": "Front view of Somnath Temple beside the sea",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Dwarkadhish Temple",
+    "category": "Religious Tours",
+    "media": {
+      "src": "/images/routes/04-dwarkadhish-temple.webp",
+      "name": "Dwarkadhish Temple",
+      "alt": "Carved stone towers and flag at Dwarkadhish Temple",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "India Gate, New Delhi",
+    "category": "Tourist Destinations",
+    "media": {
+      "src": "/images/routes/05-india-gate.webp",
+      "name": "India Gate, New Delhi",
+      "alt": "India Gate viewed from the front in New Delhi",
+      "category": "Tourist Destinations",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Taj Mahal, Agra",
+    "category": "Tourist Destinations",
+    "media": {
+      "src": "/images/routes/06-taj-mahal.webp",
+      "name": "Taj Mahal, Agra",
+      "alt": "Taj Mahal and reflecting pool in Agra",
+      "category": "Tourist Destinations",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Nageshwar Jyotirlinga",
+    "category": "Religious Tours",
+    "media": {
+      "src": "/images/routes/07-nageshwar-jyotirlinga.webp",
+      "name": "Nageshwar Jyotirlinga",
+      "alt": "Shiva statue beside the Nageshwar Jyotirlinga temple",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Ambaji Temple, Banaskantha",
+    "category": "Religious Tours",
+    "media": {
+      "src": "/images/routes/08-ambaji-temple.webp",
+      "name": "Ambaji Temple, Banaskantha",
+      "alt": "Ambaji Temple courtyard and golden spire in Banaskantha",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "Maya Devi Temple, Haridwar",
+    "category": "Religious Tours",
+    "media": {
+      "src": "/images/1920x1080/routes/09-maya-devi-temple-haridwar.webp",
+      "name": "Maya Devi Temple, Haridwar",
+      "alt": "Red facade and temple spires at Maya Devi Temple in Haridwar",
+      "category": "Religious Tours",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  }
+]
