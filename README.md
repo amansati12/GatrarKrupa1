@@ -9,10 +9,10 @@ Open this directory in a terminal. Use Ruby 3.4 with RubyGems and a native compi
 ~~~sh
 bundle install
 bundle exec jekyll build --strict_front_matter
-bundle exec jekyll serve --host 127.0.0.1 --port 4000
+bundle exec jekyll serve --host 127.0.0.1 --port 4000 --baseurl=
 ~~~
 
-The build writes the static website to `_site/`. If Bundler on Windows reports an invalid `RUBYOPT` switch from a Ruby installation path containing spaces, use `ruby -rbundler/setup -S jekyll` followed by the same `build` or `serve` arguments.
+The build writes the static website to `_site/`. GitHub Pages serves the site under `/GatrarKrupa1`. The `--baseurl=` option serves the local preview at `http://127.0.0.1:4000/`. If Bundler on Windows reports an invalid `RUBYOPT` switch from a Ruby installation path containing spaces, use `ruby -rbundler/setup -S jekyll` followed by the same `build` or `serve` arguments.
 
 ## Edit the site
 
@@ -24,11 +24,12 @@ The build writes the static website to `_site/`. If Bundler on Windows reports a
 
 ## Cloudflare Pages preview
 
-Run these commands from this directory after building Jekyll. The local preview serves `_site/`, the redirects and the Reviews Function.
+Run these commands from this directory to build and preview the site at the local root. The preview serves `_site/`, the redirects and the Reviews Function.
 
 ~~~sh
+bundle exec jekyll build --strict_front_matter --baseurl=
 npm ci
 npx --yes wrangler@4.173.0 pages dev _site --port 4177 --ip 127.0.0.1
 ~~~
 
-The optional Google feed reads `GOOGLE_PLACES_API_KEY` and `GOOGLE_PLACE_ID` from the Function environment. Set those in the Pages project or a local `.dev.vars` file. On a static host, set `live_google_reviews: false` in `_config.yml` to hide the live feedback controls. The supplied review excerpts and Business Profile links work independently of this feed.
+The optional Google feed reads `GOOGLE_PLACES_API_KEY` and `GOOGLE_PLACE_ID` from the Function environment. Set those in the Pages project or a local `.dev.vars` file. Set `live_google_reviews: true` for a Cloudflare build with the Function configured. The GitHub Pages build uses the supplied review excerpts and Business Profile links.
