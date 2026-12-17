@@ -3,6 +3,8 @@
 }
 .about-intro-copy { grid-area: copy; }
 .about-porbandar-photo { grid-area: photo; }
+.about-porbandar-photo .feature-photo.full-photo { aspect-ratio: 3 / 2; }
+.about-porbandar-photo .feature-photo.full-photo img { object-fit: cover; }
 .about-detail-card { display: flex; flex-direction: column; align-items: start; }
 .about-detail-copy { display: flex; flex: 1; flex-direction: column; }
 .about-detail-copy > .text-link { align-self: start; margin-top: auto; padding-top: 12px; }
