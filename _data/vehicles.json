@@ -26,7 +26,6 @@
     "slug": "toyota-etios",
     "title": "Toyota Etios",
     "category": "Sedan",
-    "historicalRate": 10,
     "legacySeats": "Previously listed as 4 seats. Confirm passenger capacity for your trip.",
     "image": {
       "src": "/images/taxis/etios.webp",
@@ -51,7 +50,6 @@
     "slug": "swift-dzire",
     "title": "Maruti Suzuki Swift Dzire",
     "category": "Sedan",
-    "historicalRate": 10,
     "legacySeats": "Previously listed as 4 seats. Confirm passenger capacity for your trip.",
     "image": {
       "src": "/images/taxis/dzire.webp",
@@ -76,7 +74,6 @@
     "slug": "maruti-ertiga",
     "title": "Maruti Suzuki Ertiga",
     "category": "MPV",
-    "historicalRate": 12,
     "legacySeats": "Earlier listings give different seat counts. Confirm passenger capacity excluding the driver.",
     "image": {
       "src": "/images/taxis/fleet/maruti-ertiga-wide.webp",

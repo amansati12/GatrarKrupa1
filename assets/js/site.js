@@ -1,5 +1,5 @@
 import { setupBooking, setupContact, setupQuickBooking } from "./enquiry.js";
-import { setupDirectory, setupFare, setupGallery } from "./directories.js";
+import { setupDirectory, setupGallery } from "./directories.js";
 import { setupHero, setupMotion } from "./motion.js";
 
 function setupNavigation() {
@@ -189,7 +189,6 @@ document.querySelectorAll("[data-enquiry=booking]").forEach(setupBooking);
 setupContact(document.querySelector(".contact-form"));
 document.querySelectorAll("[data-directory]").forEach(setupDirectory);
 document.querySelectorAll("[data-gallery]").forEach(setupGallery);
-document.querySelectorAll("[data-fare-calculator]").forEach(setupFare);
 document.querySelectorAll(".map-panel").forEach(setupMap);
 document.querySelectorAll("[data-testimonials]").forEach(setupTestimonials);
 document.querySelectorAll("[data-google-reviews]").forEach(setupGoogleReviews);

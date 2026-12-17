@@ -1,6 +1,6 @@
 # Gatrar Krupa Taxi Service on Jekyll
 
-Ruby and Bundler build the pages, and browser JavaScript handles the slider, forms, filters, fare calculator, gallery and motion. The optional live Google Reviews endpoint runs in a Cloudflare Pages Function.
+Ruby and Bundler build the pages, and browser JavaScript handles the slider, forms, filters, gallery and motion. The optional live Google Reviews endpoint runs in a Cloudflare Pages Function.
 
 ## Build and preview
 

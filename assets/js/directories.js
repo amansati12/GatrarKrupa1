@@ -1,5 +1,3 @@
-import { bookingUrl, definition } from "./enquiry.js";
-
 export function setupDirectory(section) {
   const kind = section.dataset.directory;
   const controls = section.querySelector(".directory-filters");
@@ -113,66 +111,4 @@ export function setupGallery(section) {
     move(event.key === "ArrowLeft" ? -1 : 1);
   });
   updateArrows();
-}
-
-const currency = (value) => new Intl.NumberFormat("en-IN", {
-  style: "currency", currency: "INR", maximumFractionDigits: 2, minimumFractionDigits: 0,
-}).format(value);
-
-function element(tag, text, className) {
-  const node = document.createElement(tag);
-  node.textContent = text;
-  if (className) node.className = className;
-  return node;
-}
-
-export function setupFare(form) {
-  const fields = form.elements;
-  const output = form.closest(".fare-shell").querySelector(".fare-result");
-  const initial = [...output.children];
-  const note = form.querySelector("[data-one-way]");
-  const basis = form.querySelector("[data-round-trip]");
-  const label = form.querySelector("[data-distance-label]");
-
-  form.addEventListener("input", () => {
-    const trip = fields.trip.value;
-    label.textContent = trip === "One Way" ? "One-way distance (km)" : "Estimated distance (km)";
-    note.hidden = trip !== "One Way";
-    basis.hidden = trip !== "Round Trip";
-    if (basis.hidden) fields.basis.value = "one-way";
-    output.replaceChildren(...initial);
-  });
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const vehicle = fields.vehicle.selectedOptions[0];
-    const trip = fields.trip.value;
-    const entered = Math.round(Number(fields.distance.value) * 100) / 100;
-    const days = Number(fields.days.value);
-    if (!vehicle || !form.checkValidity()) return;
-
-    const rate = Number(vehicle.dataset.rate);
-    const daily = Number(vehicle.dataset.minimum);
-    const journey = entered * (trip === "Round Trip" && fields.basis.value === "one-way" ? 2 : 1);
-    const billable = Math.max(trip === "One Way" ? entered * 2 : journey, daily * days);
-    const base = billable * rate;
-    const fees = (JSON.parse(vehicle.dataset.fees) ?? []).filter((fee) => !fee.tripTypes || fee.tripTypes.includes(trip));
-    const total = base + fees.reduce((sum, fee) => sum + fee.amount, 0);
-    const name = vehicle.textContent.trim();
-    const rows = [
-      ["Entered distance", entered + " km"], ["Estimated journey", journey + " km"],
-    ];
-    if (trip === "One Way") rows.push(["Return distance included in fare", entered + " km"]);
-    rows.push(["Base fare (" + currency(rate) + "/km)", currency(base)]);
-    if (vehicle.dataset.minimum !== "") rows.push(["Confirmed daily minimum", daily + " km/day"]);
-    for (const fee of fees) rows.push([fee.label, currency(fee.amount)]);
-    if (!fees.length) rows.push(["Confirmed additional charges", "Contact us"]);
-    const terms = document.createElement("dl");
-    terms.append(...rows.map(([key, value]) => definition(key, value)));
-    const link = element("a", "Request Final Quote ↗", "btn outline");
-    link.href = bookingUrl({ vehicle: name, trip });
-    const disclaimer = vehicle.dataset.approved === "true" ? "Estimate subject to final quotation."
-      : "This estimate uses the previously advertised rate. Confirm current pricing and any additional charges with the business.";
-    output.replaceChildren(element("p", "Estimated total", "eyebrow"), element("strong", currency(total), "fare-number"),
-      element("p", name + " · " + billable + " billable km"), terms, element("p", disclaimer, "note"), link);
-  });
 }
