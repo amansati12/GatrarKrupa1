@@ -37,7 +37,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/motion.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/jekyll.css' | relative_url }}">
   {% if page.section == 'about-us' %}<link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url }}">{% endif %}
-  {% if page.section == 'drivers' %}<link rel="stylesheet" href="{{ '/assets/css/drivers.css' | relative_url }}">{% endif %}
+  {% if page.section == 'drivers' or page.section == 'home' %}<link rel="stylesheet" href="{{ '/assets/css/drivers.css' | relative_url }}">{% endif %}
   {% if page.section == 'home' or page.section == 'testimonials' or page.section == 'google-reviews' %}<link rel="stylesheet" href="{{ '/assets/css/reviews.css' | relative_url }}">{% endif %}
   {% if page.hero_poster %}
   <link rel="preload" as="image" href="{{ page.mobile_poster | relative_url }}" media="(max-width: 760px)">
