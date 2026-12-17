@@ -6,6 +6,28 @@
 .about-detail-card { display: flex; flex-direction: column; align-items: start; }
 .about-detail-copy { display: flex; flex: 1; flex-direction: column; }
 .about-detail-copy > .text-link { align-self: start; margin-top: auto; padding-top: 12px; }
+.about-card-list .about-service-card {
+  align-items: stretch;
+  padding: 0;
+  overflow: hidden;
+}
+.about-service-media {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--blue-pale);
+}
+.about-service-media img {
+  object-fit: cover;
+  transition: transform .4s;
+}
+.about-service-card:hover .about-service-media img { transform: scale(1.045); }
+.about-service-card .about-detail-copy {
+  padding: clamp(16px, 1.8vw, 22px) clamp(16px, 2vw, 24px) clamp(16px, 2vw, 24px);
+}
+.about-service-card .about-detail-copy h3 { margin: 0 0 7px; }
+.about-service-card .about-detail-copy p { margin: 0; }
+.about-service-card .about-detail-copy > .text-link { padding-top: 12px; }
 
 @media (max-width: 760px) {
   .about-page .page-hero { min-height: 0; }
@@ -36,7 +58,7 @@
     border: 1px solid var(--line);
     border-radius: 10px;
   }
-  .about-card-list > .about-detail-card {
+  .about-card-list > .about-detail-card:not(.about-service-card) {
     min-width: 0;
     display: grid;
     grid-template-columns: 36px minmax(0, 1fr);
@@ -49,10 +71,22 @@
     box-shadow: none;
     translate: none;
   }
-  .about-card-list > .about-detail-card + .about-detail-card { border-top: 1px solid var(--line); }
+  .about-card-list > .about-detail-card:not(.about-service-card) + .about-detail-card:not(.about-service-card) { border-top: 1px solid var(--line); }
   .about-detail-card .icon-box { width: 36px; height: 36px; border-radius: 7px; }
   .about-detail-card .icon-box svg { width: 18px; height: 18px; }
   .about-detail-card h3 { font-size: 1.04rem; line-height: 1.25; margin: 0; }
   .about-detail-card p { margin: 5px 0 0; font-size: .88rem; line-height: 1.52; }
   .about-detail-copy > .text-link { min-height: 44px; padding-top: 0; }
+  .about-card-list > .about-service-card {
+    display: flex;
+    padding: 0;
+    overflow: hidden;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 8px 39px #101c2a0c;
+  }
+  .about-service-card .about-detail-copy { padding: 14px 15px 10px; }
+  .about-service-card .about-detail-copy h3 { font-size: 1.12rem; line-height: 1.25; margin: 0 0 6px; }
+  .about-service-card .about-detail-copy > .text-link { padding-top: 2px; }
 }
