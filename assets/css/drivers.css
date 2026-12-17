@@ -49,13 +49,10 @@
 .drivers-directory .driver-portrait img { object-position: center top; transform: none; }
 .drivers-directory .driver-portrait.placeholder {
   background: #fff;
-  border: 1px solid #edf0f4;
-  display: grid;
-  place-items: center;
 }
 .drivers-directory .driver-portrait.placeholder img {
-  object-fit: contain;
-  padding: 10px 12%;
+  object-fit: cover;
+  padding: 0;
   transform: none !important;
 }
 .drivers-directory .driver-card-copy {
