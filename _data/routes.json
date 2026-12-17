@@ -1,5 +1,59 @@
 [
   {
+    "slug": "porbandar-to-diu",
+    "title": "Porbandar to Diu",
+    "destination": "Diu",
+    "categories": [
+      "Gujarat Routes",
+      "Tourist Destinations"
+    ],
+    "description": "Plan a private taxi enquiry from Porbandar to Diu. Share your beach stops, sightseeing plans and whether you need the car for the return journey.",
+    "attractions": [
+      "Diu Fort",
+      "Nagoa Beach",
+      "Naida Caves"
+    ],
+    "tip": "Confirm your beach, hotel and sightseeing stops with the driver in advance, and decide whether you want a same-day return or an overnight stay.",
+    "featured": true,
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com",
+    "image": {
+      "src": "/images/routes/10-diu-beach.webp",
+      "name": "Diu Beach",
+      "alt": "Stone fort walls beside the beach and sea at Diu",
+      "category": "Tourist Destinations",
+      "fit": "contain"
+    }
+  },
+  {
+    "slug": "porbandar-to-sasan-gir",
+    "title": "Porbandar to Sasan Gir Forest",
+    "destination": "Sasan Gir",
+    "categories": [
+      "Gujarat Routes",
+      "Tourist Destinations"
+    ],
+    "description": "Plan a taxi enquiry from Porbandar to Sasan Gir Forest. Share your safari timing, group size and return plans so the trip can be arranged around your schedule.",
+    "attractions": [
+      "Gir National Park",
+      "Devalia Safari Park",
+      "Kamleshwar Dam"
+    ],
+    "tip": "Book your safari slot in advance and share the reporting time with the driver. Keep a valid photo ID ready for forest entry.",
+    "featured": true,
+    "status": "published",
+    "verification": "legacy",
+    "source": "https://gatrarkrupa.com",
+    "image": {
+      "src": "/images/routes/11-sasan-gir-forest.webp",
+      "name": "Sasan Gir Forest",
+      "alt": "Two lions resting in the dry forest at Sasan Gir",
+      "category": "Tourist Destinations",
+      "fit": "contain"
+    }
+  },
+  {
     "slug": "porbandar-to-dwarka",
     "title": "Porbandar to Dwarka",
     "destination": "Dwarka",

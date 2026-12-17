@@ -1,6 +1,26 @@
 [
   {
     "status": "published",
+    "verification": "approved",
+    "source": "Vehicle photos supplied by the business",
+    "slug": "force-urbania",
+    "title": "Force Urbania",
+    "category": "Minibus",
+    "image": {
+      "src": "/images/taxis/fleet/force-urbania-wide.webp",
+      "alt": "Dark grey Force Urbania minibus from the side",
+      "fit": "contain"
+    },
+    "featured": true,
+    "trips": [
+      "Group transfers",
+      "Family tours",
+      "Outstation trips"
+    ],
+    "description": "Enquire about the Urbania for group travel. Share your itinerary, passenger count and luggage for a quote."
+  },
+  {
+    "status": "published",
     "verification": "legacy",
     "source": "https://gatrarkrupa.com/G_Cars.html",
     "slug": "toyota-etios",
@@ -128,25 +148,5 @@
       "Outstation trips"
     ],
     "description": "Share your group size and stops to get a Traveller quote for a transfer or group outing."
-  },
-  {
-    "status": "published",
-    "verification": "approved",
-    "source": "Vehicle photos supplied by the business",
-    "slug": "force-urbania",
-    "title": "Force Urbania",
-    "category": "Minibus",
-    "image": {
-      "src": "/images/taxis/fleet/force-urbania-wide.webp",
-      "alt": "Dark grey Force Urbania minibus from the side",
-      "fit": "contain"
-    },
-    "featured": true,
-    "trips": [
-      "Group transfers",
-      "Family tours",
-      "Outstation trips"
-    ],
-    "description": "Enquire about the Urbania for group travel. Share your itinerary, passenger count and luggage for a quote."
   }
 ]
