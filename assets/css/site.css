@@ -300,6 +300,8 @@ svg { flex-shrink: 0; }
   max-height: 100%;
 }
 .blog-card-media .blog-photo-border { border-width: 3px; }
+.route-article-photo { position: relative; margin: 0 0 clamp(18px, 2.5vw, 28px); aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #e9eef5; }
+.route-article-photo img { object-fit: cover; }
 .detail-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(245px,.48fr); gap: clamp(16px, 5vw, 74px); align-items: start; }
 .detail-aside { display: grid; gap: 12px; }
 .detail-aside .btn { width: 100%; }
