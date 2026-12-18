@@ -314,13 +314,8 @@ svg { flex-shrink: 0; }
 .gallery-card button { display: block; text-align: left; width: 100%; }
 .gallery-card button > strong { display: block; padding: 9px 2px 4px; color: var(--ink); }
 .gallery-card .credit { margin: 3px 2px 10px; }
-[data-directory="route"] .card { background: transparent; border: 0; border-radius: 0; box-shadow: none; }
-[data-directory="route"] .card[data-depth="card"] { transform: none; }
-[data-directory="route"] .card[data-depth="card"]:hover { box-shadow: none; }
-[data-directory="route"] .card[data-depth="card"]::after { display: none; }
-[data-directory="route"] .card[data-depth="card"] .card-media { height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+[data-directory="route"] .card[data-depth="card"] .card-media { height: auto; aspect-ratio: 16 / 9; }
 [data-directory="route"] .card[data-depth="card"] .card-media img { object-fit: cover; }
-[data-directory="route"] .card .card-body { padding: 10px 2px 0; }
 .lightbox { position: fixed; color: white; background: var(--deep); border-radius: 10px; border: 1px solid #ffffff55; padding: 12px; width: min(100% - 24px, 1050px); max-height: 92dvh; margin: auto; }
 .lightbox::backdrop { background: #000c30d9; }
 .lightbox figure { height: min(66dvh, 680px); position: relative; margin: 0; }
