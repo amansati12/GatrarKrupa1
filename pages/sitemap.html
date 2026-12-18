@@ -1,0 +1,97 @@
+---
+permalink: "/sitemap.html"
+path_name: "/sitemap"
+section: "sitemap"
+title: "Sitemap | Gatrar Krupa Taxi Service"
+in_sitemap: true
+description: "Browse every page on the Gatrar Krupa Taxi Service website: taxi services, Porbandar routes, vehicles, travel guides and contact pages."
+social_title: "Sitemap"
+social_type: "website"
+social_image: "/images/hero/porbandar-taxi-poster.webp"
+social_alt: "Illustrative white MPV with family on a coastal road"
+---
+<section class="page-hero">
+  <div class="shell page-hero-body">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumbs">
+        <li><a href="{{ site.baseurl }}/">Home</a></li>
+        <li><svg aria-hidden="true" class="lucide lucide-chevron-right" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg><span aria-current="page">Sitemap</span></li>
+      </ol>
+    </nav>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gatrarkrupa.com/"},{"@type":"ListItem","position":2,"name":"Sitemap","item":"https://gatrarkrupa.com/sitemap"}]}</script>
+    <div>
+      <div>
+        <p class="eyebrow light">Website map</p>
+        <h1>Sitemap</h1>
+        <p class="page-lead">Find every page on Gatrar Krupa Taxi Service — taxi services, routes from Porbandar, vehicles, travel guides and contact details — all in one place.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section shell sitemap-page">
+  <div class="sitemap-grid">
+    <div class="panel sitemap-group">
+      <h2>Main pages</h2>
+      <ul class="sitemap-links">
+        <li><a href="{{ site.baseurl }}/">Home</a></li>
+        <li><a href="{{ site.baseurl }}/about-us">About Us</a></li>
+        <li><a href="{{ site.baseurl }}/drivers">Our Drivers</a></li>
+        <li><a href="{{ site.baseurl }}/services">Taxi Services</a></li>
+        <li><a href="{{ site.baseurl }}/routes">Taxi Routes</a></li>
+        <li><a href="{{ site.baseurl }}/taxis">Our Fleet</a></li>
+        <li><a href="{{ site.baseurl }}/tour-packages">Tour Packages</a></li>
+        <li><a href="{{ site.baseurl }}/gallery">Photo Gallery</a></li>
+        <li><a href="{{ site.baseurl }}/blog">Travel Blog</a></li>
+        <li><a href="{{ site.baseurl }}/testimonials">Testimonials</a></li>
+        <li><a href="{{ site.baseurl }}/google-reviews">Google Reviews</a></li>
+        <li><a href="{{ site.baseurl }}/faq">FAQs</a></li>
+        <li><a href="{{ site.baseurl }}/contact-us">Contact Us</a></li>
+        <li><a href="{{ site.baseurl }}/book-now">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="panel sitemap-group">
+      <h2>Taxi services</h2>
+      <ul class="sitemap-links">
+        {% assign service_pages = site.pages | where: "section", "services" | where_exp: "item", "item.path_name != '/services'" | sort: "path_name" %}
+        {% for item in service_pages %}
+        <li><a href="{{ site.baseurl }}{{ item.path_name }}">{{ item.title | replace: " | Gatrar Krupa Taxi Service", "" | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="panel sitemap-group">
+      <h2>Taxi routes from Porbandar</h2>
+      <ul class="sitemap-links">
+        {% for route in site.data.routes %}
+        {% if route.status == "published" %}
+        <li><a href="{{ site.baseurl }}/routes/{{ route.slug }}">{{ route.title | escape }}</a></li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="panel sitemap-group">
+      <h2>Our taxi fleet</h2>
+      <ul class="sitemap-links">
+        {% for vehicle in site.data.vehicles %}
+        <li><a href="{{ site.baseurl }}/taxis/{{ vehicle.slug }}">{{ vehicle.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="panel sitemap-group wide">
+      <h2>Travel blog</h2>
+      <ul class="sitemap-links">
+        {% for post in site.data.blog %}
+        <li><a href="{{ site.baseurl }}/blog/{{ post.slug }}">{{ post.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="panel sitemap-group wide">
+      <h2>Policies &amp; information</h2>
+      <ul class="sitemap-links">
+        <li><a href="{{ site.baseurl }}/privacy-policy">Privacy Policy</a></li>
+        <li><a href="{{ site.baseurl }}/terms-and-conditions">Terms &amp; Conditions</a></li>
+        <li><a href="{{ site.baseurl }}/cancellation-policy">Cancellation Policy</a></li>
+        <li><a href="{{ site.baseurl }}/sitemap.xml">XML Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
