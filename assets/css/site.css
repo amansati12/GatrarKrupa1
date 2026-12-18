@@ -167,13 +167,10 @@ svg { flex-shrink: 0; }
 .card-body p { color: var(--muted); font-size: .89rem; }
 .card-body h3 a:hover { color: var(--brand-accent); }
 .card-body .mini-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--brand-accent); font-weight: 750; }
-.mini-label, .card-facts, .card-facts span, .price-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.mini-label, .card-facts, .card-facts span { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .card-facts { gap: 10px; color: var(--muted); font-size: .74rem; }
 .card-facts:empty { display: none; }
 .card-facts svg { color: var(--brand-accent); }
-.price-line { font-size: .85rem; }
-.price-line strong { color: var(--brand-primary); font: 700 1.65rem var(--heading); }
-.price-line small { margin-left: 5px; color: var(--muted); font-size: .65rem; }
 .card-actions { margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 7px; width: 100%; }
 .card-body > .text-link { margin-top: auto; }
 .card .credit { margin-top: 0; }
@@ -302,6 +299,7 @@ svg { flex-shrink: 0; }
 .blog-card-media .blog-photo-border { border-width: 3px; }
 .route-article-photo { position: relative; margin: clamp(18px, 2.4vw, 28px) 0; aspect-ratio: 16 / 9; border: 2px solid var(--brand-primary); border-radius: 10px; overflow: hidden; background: #e9eef5; }
 .route-article-photo img { object-fit: cover; }
+.detail-layout > .prose:only-child { grid-column: 1 / -1; }
 .detail-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(245px,.48fr); gap: clamp(16px, 5vw, 74px); align-items: start; }
 .detail-aside { display: grid; gap: 12px; }
 .detail-aside .btn { width: 100%; }

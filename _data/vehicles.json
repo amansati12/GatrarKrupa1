@@ -23,54 +23,6 @@
     "status": "published",
     "verification": "legacy",
     "source": "https://gatrarkrupa.com/G_Cars.html",
-    "slug": "toyota-etios",
-    "title": "Toyota Etios",
-    "category": "Sedan",
-    "legacySeats": "Previously listed as 4 seats. Confirm passenger capacity for your trip.",
-    "image": {
-      "src": "/images/taxis/etios.webp",
-      "alt": "Representative photo of a Toyota Etios",
-      "credit": "Lingeswaran Marimuthukumar",
-      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Etios_(5989331111).jpg",
-      "license": "https://creativecommons.org/licenses/by/2.0/",
-      "fit": "contain"
-    },
-    "representativeImage": true,
-    "trips": [
-      "City rides",
-      "Transfers",
-      "Outstation trips"
-    ],
-    "description": "A sedan option for city pickups, transfers and outstation rides. Share your passenger count and luggage so the team can check the fit."
-  },
-  {
-    "status": "published",
-    "verification": "legacy",
-    "source": "https://gatrarkrupa.com/G_Cars.html",
-    "slug": "swift-dzire",
-    "title": "Maruti Suzuki Swift Dzire",
-    "category": "Sedan",
-    "legacySeats": "Previously listed as 4 seats. Confirm passenger capacity for your trip.",
-    "image": {
-      "src": "/images/taxis/dzire.webp",
-      "alt": "Representative photo of a Maruti Suzuki Swift Dzire",
-      "credit": "Aman Gupta",
-      "source": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Swift_Dzire.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "fit": "contain"
-    },
-    "representativeImage": true,
-    "trips": [
-      "City rides",
-      "Transfers",
-      "Outstation trips"
-    ],
-    "description": "A sedan to enquire about for errands around Porbandar, a station pickup or a point-to-point ride across Gujarat."
-  },
-  {
-    "status": "published",
-    "verification": "legacy",
-    "source": "https://gatrarkrupa.com/G_Cars.html",
     "slug": "maruti-ertiga",
     "title": "Maruti Suzuki Ertiga",
     "category": "MPV",
