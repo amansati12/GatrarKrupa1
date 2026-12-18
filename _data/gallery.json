@@ -1,5 +1,16 @@
 [
   {
+    "name": "Force Urbania",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/force-urbania-wide.webp",
+      "alt": "Dark grey Force Urbania minibus from the side",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "name": "Maruti Suzuki Ertiga",
     "category": "Our Cars",
     "media": {
@@ -38,17 +49,6 @@
     "media": {
       "src": "/images/1920x1080/taxis/fleet/force-traveller-wide.webp",
       "alt": "White Force Traveller minibus from the front and side",
-      "fit": "contain",
-      "width": 1920,
-      "height": 1080
-    }
-  },
-  {
-    "name": "Force Urbania",
-    "category": "Our Cars",
-    "media": {
-      "src": "/images/1920x1080/taxis/fleet/force-urbania-wide.webp",
-      "alt": "Dark grey Force Urbania minibus from the side",
       "fit": "contain",
       "width": 1920,
       "height": 1080
