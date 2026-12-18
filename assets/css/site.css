@@ -308,11 +308,12 @@ svg { flex-shrink: 0; }
 .contact-list :is(a,span) { display: flex; gap: 9px; align-items: start; }
 .contact-list svg { color: var(--brand-accent); margin-top: 3px; }
 .share-links { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 10px 18px; }
-.gallery-card { background: white; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.gallery-card { background: transparent; border: 0; border-radius: 0; overflow: visible; }
 .gallery-card .gallery-photo-media { height: auto; aspect-ratio: 16 / 9; }
+.gallery-card :is(.gallery-photo-media, .card-media) { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .gallery-card button { display: block; text-align: left; width: 100%; }
-.gallery-card button > strong { display: block; padding: 9px 12px 4px; color: var(--ink); }
-.gallery-card .credit { margin: 3px 12px 10px; }
+.gallery-card button > strong { display: block; padding: 9px 2px 4px; color: var(--ink); }
+.gallery-card .credit { margin: 3px 2px 10px; }
 .lightbox { position: fixed; color: white; background: var(--deep); border-radius: 10px; border: 1px solid #ffffff55; padding: 12px; width: min(100% - 24px, 1050px); max-height: 92dvh; margin: auto; }
 .lightbox::backdrop { background: #000c30d9; }
 .lightbox figure { height: min(66dvh, 680px); position: relative; margin: 0; }
