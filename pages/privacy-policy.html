@@ -33,6 +33,10 @@ social_alt: "Illustrative white MPV with family on a coastal road"
     <p>The website prepares an enquiry for you to review and send in WhatsApp. It does not store your form details on a Gatrar Krupa application server.</p>
     <p>For the current information, call <a href="tel:+919879450813">+91 98794 50813</a>.</p>
   </section>
+  <section>
+    <h2>Analytics</h2>
+    <p>If analytics is enabled, this website uses Google Analytics and Microsoft Clarity to understand how visitors use its pages. These tools load only after you choose “Allow analytics” in the consent prompt, and you can change your preference at any time using the button below.</p>
+  </section>
 </section>
 
-{% if site.analytics_id != "" %}<div class="shell section compact"><button class="btn outline analytics-preferences" type="button" hidden>Change analytics preference</button></div>{% endif %}
+{% if site.analytics_id != "" or site.clarity_id != "" %}<div class="shell section compact"><button class="btn outline analytics-preferences" type="button" hidden>Change analytics preference</button></div>{% endif %}

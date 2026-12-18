@@ -22,6 +22,10 @@ The build writes the static website to `_site/`. GitHub Pages serves the site un
 - `_data/` also contains the public gallery, vehicle rates, route and navigation records, and featured testimonials.
 - `assets/css/` and `assets/js/` contain the theme and browser interactions. `images/` and `videos/` contain the site imagery and slider video.
 
+## Analytics
+
+Set `analytics_id` (Google Analytics 4) and/or `clarity_id` (Microsoft Clarity project ID) in `_config.yml`. Both load only after a visitor allows analytics in the consent prompt. The Microsoft Clarity ID is the short code in the `clarity.ms/tag/...` snippet from Clarity settings.
+
 ## Cloudflare Pages preview
 
 Run these commands from this directory to build and preview the site at the local root. The preview serves `_site/`, the redirects and the Reviews Function.
