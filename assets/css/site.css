@@ -303,6 +303,10 @@ svg { flex-shrink: 0; }
 .detail-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(245px,.48fr); gap: clamp(16px, 5vw, 74px); align-items: start; }
 .detail-aside { display: grid; gap: 12px; }
 .detail-aside .btn { width: 100%; }
+.vehicle-aside .aside-facts { list-style: none; padding: 0; margin: 2px 0 6px; display: grid; gap: 9px; }
+.vehicle-aside .aside-facts li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 9px; border-bottom: 1px solid var(--line); font-size: .87rem; }
+.vehicle-aside .aside-facts li span:first-child { color: var(--muted); }
+.vehicle-aside .aside-facts li span:last-child { color: var(--ink); font-weight: 680; text-align: right; }
 .detail-aside h2 { font-size: clamp(1.32rem, 2vw, 1.65rem); }
 .contact-list { display: grid; gap: 15px; font-style: normal; }
 .contact-list :is(a,span) { display: flex; gap: 9px; align-items: start; }
