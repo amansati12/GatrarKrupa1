@@ -10,6 +10,7 @@ social_type: "website"
 social_image: "/images/1920x1080/hero/porbandar-taxi-poster.webp"
 social_alt: "Illustrative white MPV with family on a coastal road"
 ---
+{% assign featured = site.data.blog | where: 'featured', true | first %}
 <section class="page-hero">
   <div class="shell page-hero-body">
     <nav aria-label="Breadcrumb">
@@ -19,29 +20,58 @@ social_alt: "Illustrative white MPV with family on a coastal road"
       </ol>
     </nav>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gatrarkrupa.com/"},{"@type":"ListItem","position":2,"name":"The Porbandar travel journal"}]}</script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Porbandar Travel Blog",
+      "description": {{ page.description | jsonify }},
+      "url": {{ page.path_name | absolute_url | jsonify }},
+      "inLanguage": {{ site.lang | default: 'en-IN' | jsonify }},
+      "blogPost": [{% for article in site.data.blog %}
+        {
+          "@type": "BlogPosting",
+          "headline": {{ article.title | jsonify }},
+          "url": {{ article.slug | prepend: '/blog/' | absolute_url | jsonify }},
+          "datePublished": "2026-12-10",
+          "dateModified": {{ article.lastUpdated | jsonify }},
+          "articleSection": {{ article.category | jsonify }}
+        }{% unless forloop.last %},{% endunless %}{% endfor %}
+      ]
+    }
+    </script>
     <div>
       <div>
         <p class="eyebrow light">Travel Blog</p>
         <h1>The Porbandar travel journal</h1>
         <p class="page-lead">Original Porbandar and Gujarat travel guides, route planning articles and practical advice for booking a taxi.</p>
+        <div class="guide-meta hero-meta">
+          <span>{{ site.data.blog.size }} travel guides</span>
+          <span>Porbandar &amp; Saurashtra</span>
+          {% if featured %}<span>Updated {{ featured.lastUpdated | date: "%b %Y" }}</span>{% endif %}
+        </div>
       </div>
     </div>
   </div>
 </section>
-{% assign featured = site.data.blog | where: 'featured', true | first %}
 {% if featured %}
 <section class="section compact surface">
-  <div class="shell split">
+  <div class="shell split featured-guide">
     {% if featured.image %}
-    <div>
+    <div class="featured-guide-media">
       {% include blog-photo.html photo=featured.image %}
       {% include media-credit.html media=featured.image %}
     </div>
     {% endif %}
     <div class="split-copy">
-      <p class="eyebrow">Featured · {{ featured.readingTime }} min read</p>
+      <p class="eyebrow">Featured guide</p>
       <h2>{{ featured.title | escape }}</h2>
       <p>{{ featured.description | escape }}</p>
+      <div class="guide-meta">
+        <span>{{ featured.category | escape }}</span>
+        <span>{{ featured.readingTime }} min read</span>
+        <span>Updated {{ featured.lastUpdated | date: "%d %b %Y" }}</span>
+      </div>
       <a class="btn primary" href="{{ '/blog/' | append: featured.slug | relative_url }}">Read the guide {% include arrow-up-right.html %}</a>
     </div>
   </div>
@@ -50,7 +80,9 @@ social_alt: "Illustrative white MPV with family on a coastal road"
 <section class="section shell" data-directory="article">
   <div class="section-title">
     <div>
+      <p class="eyebrow">Travel tips &amp; route guides</p>
       <h2>All travel guides</h2>
+      <p>Browse practical guides for booking taxis, planning temple routes and making the most of your time in Porbandar and Saurashtra.</p>
     </div>
   </div>
   <div class="directory-filters">
@@ -58,7 +90,7 @@ social_alt: "Illustrative white MPV with family on a coastal road"
     <label class="field">Blog category<select name="category"><option selected="" value="">All categories</option><option>Booking Guides</option><option>Destination Guides</option><option>Trip Planning</option></select></label>
     <button class="btn outline" type="button">Clear filters</button>
   </div>
-  <p aria-live="polite" class="result-count">12 articles</p>
+  <p aria-live="polite" class="result-count">{{ site.data.blog.size }} articles</p>
   <div class="card-grid" data-directory-grid="">
     {% for article in site.data.blog %}{% include article-card.html article=article %}{% endfor %}
   </div>

@@ -6,6 +6,7 @@ layout: default
 {% assign url = page.path_name | absolute_url %}
 {% assign home = '/' | absolute_url %}
 {% assign site_name = site.title %}
+{% assign published = page.date_published | default: page.last_modified %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org", "@type": "Article",
@@ -13,8 +14,10 @@ layout: default
   "description": {{ article.description | jsonify }},
   "url": {{ url | jsonify }},
   "mainEntityOfPage": {{ url | jsonify }},
-  "datePublished": {{ page.last_modified | jsonify }},
+  "datePublished": {{ published | jsonify }},
   "dateModified": {{ page.last_modified | jsonify }},
+  "articleSection": {{ article.category | jsonify }},
+  "inLanguage": {{ site.lang | default: 'en-IN' | jsonify }},
   "author": {"@type": "Organization", "name": {{ site_name | jsonify }}, "url": {{ site.url | jsonify }}},
   "publisher": {"@id": {{ home | append: "#business" | jsonify }}}{% if article.image %},
   "image": {{ article.image.src | absolute_url | jsonify }}{% endif %}
@@ -37,15 +40,27 @@ layout: default
     ]}
     </script>
     <div{% if article.image %} class="page-hero-split"{% endif %}>
-      <div><p class="eyebrow light">{{ article.category | escape }}</p><h1>{{ title | escape }}</h1><p class="page-lead">{{ article.description | escape }}</p></div>
+      <div>
+        <p class="eyebrow light">{{ article.category | escape }}</p>
+        <h1>{{ title | escape }}</h1>
+        <p class="page-lead">{{ article.description | escape }}</p>
+        <div class="guide-meta hero-meta">
+          <span>{{ article.readingTime }} min read</span>
+          <span>Updated <time datetime="{{ page.last_modified }}">{{ page.last_modified | date: "%d %b %Y" }}</time></span>
+          <span>By {{ site_name | escape }}</span>
+        </div>
+      </div>
       {% if article.image %}{% include blog-photo.html photo=article.image loading="eager" %}{% endif %}
     </div>
   </div>
 </section>
 {% if article.image.credit %}<div class="shell hero-credit">{% include media-credit.html media=article.image %}</div>{% endif %}
 <article class="section shell detail-layout">
-  <div class="prose">
-    <p class="note">By {{ site_name | escape }} · {{ article.readingTime }} min read</p>
+  <div class="prose article-prose">
+    <p class="note article-byline">By {{ site_name | escape }} · Published <time datetime="{{ published }}">{{ published | date: "%d %b %Y" }}</time> · Updated <time datetime="{{ page.last_modified }}">{{ page.last_modified | date: "%d %b %Y" }}</time></p>
+    {% if article.intro %}
+    {% for paragraph in article.intro %}<p class="article-intro">{{ paragraph | escape }}</p>{% endfor %}
+    {% endif %}
     {% for section in article.sections %}
     <section id="section-{{ forloop.index }}">
       <h2>{{ section.heading | escape }}</h2>
@@ -53,38 +68,106 @@ layout: default
       {% if section.photo %}
       <figure class="article-photo">
         {% include blog-photo.html photo=section.photo %}
-        <figcaption>{{ section.photo.caption | escape }}</figcaption>
+        {% if section.photo.caption %}<figcaption>{{ section.photo.caption | escape }}</figcaption>{% endif %}
       </figure>
       {% endif %}
     </section>
     {% endfor %}
-    <h2>Plan your taxi ride</h2>
-    <ul>{% for link in article.links %}<li><a href="{{ link.href | relative_url }}">{{ link.label | escape }}</a></li>{% endfor %}</ul>
-    {% if article.sources.size > 0 %}
-    <h2>Visitor information</h2>
-    <ul>{% for source in article.sources %}<li><a href="{{ source.href | escape }}" rel="noopener noreferrer" target="_blank">{{ source.label | escape }}</a></li>{% endfor %}</ul>
+    {% if article.checklist.size > 0 %}
+    <section id="checklist">
+      <h2>Before you travel: quick checklist</h2>
+      <ul class="article-checklist">
+        {% for item in article.checklist %}
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"><path d="m5 12 4.5 4.5L19 7"/></svg><span>{{ item | escape }}</span></li>
+        {% endfor %}
+      </ul>
+    </section>
     {% endif %}
-    <a class="btn primary" href="{{ '/book-now' | relative_url }}">Request a taxi quote {% include arrow-up-right.html %}</a>
+    {% if article.faqs.size > 0 %}
+    <section id="faqs">
+      <h2>Guide questions</h2>
+      <div class="faq-list">
+        {% for faq in article.faqs %}
+        <details name="article-questions">
+          <summary>{{ faq.question | escape }}<svg aria-hidden="true" class="lucide lucide-chevron-right" fill="none" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="19" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></summary>
+          <p>{{ faq.answer | escape }}</p>
+        </details>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    <section id="plan-your-ride">
+      <h2>Plan your taxi ride</h2>
+      <ul class="article-links">
+        {% for link in article.links %}
+        <li><a href="{{ link.href | relative_url }}"><span>{{ link.label | escape }}</span>{% include arrow-up-right.html %}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% if article.sources.size > 0 %}
+    <section id="visitor-information">
+      <h2>Visitor information</h2>
+      <ul class="article-links">
+        {% for source in article.sources %}
+        <li><a href="{{ source.href | escape }}" rel="noopener noreferrer" target="_blank"><span>{{ source.label | escape }}</span>{% include arrow-up-right.html %}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+    <div class="article-cta">
+      <div>
+        <h3>Need a taxi for this trip?</h3>
+        <p>Share your pickup point, travel dates and stops to get a personalised quote.</p>
+      </div>
+      <a class="btn primary" href="{{ '/book-now' | relative_url }}">Get Taxi Quote {% include arrow-up-right.html %}</a>
+    </div>
   </div>
-  <aside class="panel">
-    <h2>In this guide</h2>
-    <nav aria-label="Article contents">
-      <ol class="feature-list">
-        {% for section in article.sections %}<li><a class="text-link" href="#section-{{ forloop.index }}">{{ section.heading | escape }}</a></li>{% endfor %}
-      </ol>
-    </nav>
-    <h3>Share this guide</h3>
-    <div class="share-links">
-      <a class="btn outline small" href="https://wa.me/?text={{ title | append: ' ' | append: url | url_encode }}" rel="noopener noreferrer" target="_blank">WhatsApp</a>
-      <a class="btn outline small" href="mailto:?subject={{ title | url_encode }}&amp;body={{ url | url_encode }}">Email</a>
+  <aside class="detail-aside article-aside">
+    <div class="panel">
+      <h2>In this guide</h2>
+      <nav aria-label="Article contents">
+        <ol class="article-toc">
+          {% for section in article.sections %}<li><a href="#section-{{ forloop.index }}">{{ section.heading | escape }}</a></li>{% endfor %}
+          {% if article.checklist.size > 0 %}<li><a href="#checklist">Quick checklist</a></li>{% endif %}
+          {% if article.faqs.size > 0 %}<li><a href="#faqs">Guide questions</a></li>{% endif %}
+          <li><a href="#plan-your-ride">Plan your taxi ride</a></li>
+        </ol>
+      </nav>
+      <h3>Share this guide</h3>
+      <div class="share-links">
+        <a class="btn outline small" href="https://wa.me/?text={{ title | append: ' ' | append: url | url_encode }}" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+        <a class="btn outline small" href="mailto:?subject={{ title | url_encode }}&amp;body={{ url | url_encode }}">Email</a>
+      </div>
+    </div>
+    <div class="panel article-plan">
+      <h2>Plan your taxi</h2>
+      <p>Tell us where you are starting, where you want to go and how many people are travelling. The team will confirm availability and a clear quote.</p>
+      <ul class="aside-facts">
+        <li><span>Category</span><span>{{ article.category | escape }}</span></li>
+        <li><span>Reading time</span><span>{{ article.readingTime }} min</span></li>
+        <li><span>Coverage</span><span>Porbandar &amp; Saurashtra</span></li>
+        <li><span>Quote</span><span>On request</span></li>
+      </ul>
+      <a class="btn primary" href="{{ '/book-now' | relative_url }}">Get Taxi Quote {% include arrow-up-right.html %}</a>
+      <a class="btn outline" href="tel:+919879450813"><svg aria-hidden="true" class="lucide lucide-phone" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="17" xmlns="http://www.w3.org/2000/svg"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg> Call the team</a>
+      <a class="btn outline" href="https://wa.me/919879450813?text=Hello%20Gatrar%20Krupa%20Taxi%20Service%2C%20I%20would%20like%20a%20taxi%20quote." rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="lucide lucide-message-circle" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="17" xmlns="http://www.w3.org/2000/svg"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg> WhatsApp enquiry</a>
+      <a class="text-link" href="{{ '/blog' | relative_url }}">All travel guides {% include arrow-up-right.html %}</a>
     </div>
   </aside>
 </article>
 {% assign related = site.data.blog | where: 'category', article.category | where_exp: 'related_article', 'related_article.slug != article.slug' %}
+{% if related.size == 0 %}{% assign related = site.data.blog | where_exp: 'related_article', 'related_article.slug != article.slug' %}{% endif %}
 {% if related.size > 0 %}
 <section class="section surface">
   <div class="shell">
-    <div class="section-title"><div><h2>Related travel guides</h2></div></div>
+    <div class="section-title">
+      <div>
+        <p class="eyebrow">Keep reading</p>
+        <h2>Related travel guides</h2>
+        <p>More practical advice for planning temple visits, road trips and taxi bookings from Porbandar.</p>
+      </div>
+      <a class="btn outline" href="{{ '/blog' | relative_url }}">All travel guides {% include arrow-up-right.html %}</a>
+    </div>
     <div class="card-grid">
       {% for related_article in related limit:3 %}{% include article-card.html article=related_article %}{% endfor %}
     </div>
