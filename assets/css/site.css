@@ -316,6 +316,7 @@ svg { flex-shrink: 0; }
 .prose .article-links a:hover { border-color: var(--brand-accent); color: var(--brand-accent); background: var(--canvas); transform: translateY(-1px); }
 .prose .article-links a svg { color: var(--brand-accent); flex: none; }
 .article-cta { margin-top: clamp(26px, 3.4vw, 42px); padding: clamp(18px, 2.4vw, 26px); border: 1px solid var(--line); border-left: 4px solid var(--brand-gold); border-radius: 10px; background: var(--canvas); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.article-cta > div { flex: 1 1 280px; }
 .prose .article-cta h3 { margin: 0 0 5px; }
 .prose .article-cta p { margin: 0; color: var(--muted); font-size: .92rem; }
 .article-toc { list-style: none; padding: 0; margin: 4px 0 0; display: grid; counter-reset: toc; }
