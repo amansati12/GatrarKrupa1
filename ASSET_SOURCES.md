@@ -17,7 +17,7 @@ Local derivatives are WebP, resized and cropped by layout as needed. Attribution
 | `images/taxis/etios.webp` | [Toyota Etios · Lingeswaran Marimuthukumar](https://commons.wikimedia.org/wiki/File:Toyota_Etios_(5989331111).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), representative model photo |
 | `images/taxis/dzire.webp` | [Maruti Suzuki Swift Dzire · Aman Gupta](https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Swift_Dzire.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), representative model photo |
 | `images/taxis/ertiga.webp` | [Maruti Suzuki Ertiga · Akashpbrahmavar](https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Ertiga(3).jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), archived representative model photo |
-| `images/taxis/fleet/*-wide.webp` | Seven updated wide vehicle images supplied for the website | WebP copies retain the supplied dimensions and full frames |
+| `images/taxis/fleet/*-wide.webp` | Eight updated wide vehicle images supplied for the website | WebP copies retain the supplied dimensions and full frames |
 | `qa/reference/previous-fleet/force-urbania-front.webp` | Supplied front view of the Force Urbania | Archived outside the public site |
 | `images/hero/{porbandar-taxi,gujarat-tour,airport-transfer}-{poster,mobile}.webp` | OpenAI built-in ImageGen, created for this project | Illustrative transport scenes. No source claim about company vehicles, staff or a specific landmark |
 | `videos/slider.mp4` | Supplied for the homepage slider | Opening slide video with muted inline playback |

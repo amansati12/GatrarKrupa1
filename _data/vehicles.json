@@ -83,6 +83,25 @@
     "status": "published",
     "verification": "approved",
     "source": "Vehicle photos supplied by the business",
+    "slug": "toyota-innova-crysta",
+    "title": "Toyota Innova Crysta",
+    "category": "MPV",
+    "image": {
+      "src": "/images/taxis/fleet/toyota-innova-crysta-wide.webp",
+      "alt": "White Toyota Innova Crysta on a scenic road",
+      "fit": "contain"
+    },
+    "trips": [
+      "Family trips",
+      "Transfers",
+      "Outstation trips"
+    ],
+    "description": "Enquire about the Innova Crysta for family journeys and outstation trips, with seating and luggage confirmed for your group."
+  },
+  {
+    "status": "published",
+    "verification": "approved",
+    "source": "Vehicle photos supplied by the business",
     "slug": "force-traveller",
     "title": "Force Traveller",
     "category": "Minibus",

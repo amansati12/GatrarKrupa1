@@ -44,6 +44,17 @@
     }
   },
   {
+    "name": "Toyota Innova Crysta",
+    "category": "Our Cars",
+    "media": {
+      "src": "/images/1920x1080/taxis/fleet/toyota-innova-crysta-wide.webp",
+      "alt": "White Toyota Innova Crysta on a scenic road",
+      "fit": "contain",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "name": "Force Traveller",
     "category": "Our Cars",
     "media": {
